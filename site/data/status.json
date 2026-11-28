@@ -3,22 +3,6 @@
   "history": [
     {
       "action_rates": {
-        "A": 0.008333333333333333,
-        "B": 0.6385416666666667,
-        "BACKWARD": 0.18541666666666667,
-        "C": 0.04375,
-        "DOWN": 0.08958333333333333,
-        "FORWARD": 0.01875,
-        "UP": 0.015625
-      },
-      "independent_rounds": 48,
-      "nonzero_reward_rate": 0.0,
-      "nonzero_reward_rounds": 0,
-      "source_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/35522250455",
-      "updated_at": "2026-09-20T19:07:49Z"
-    },
-    {
-      "action_rates": {
         "A": 0.009375,
         "B": 0.6354166666666666,
         "BACKWARD": 0.196875,
@@ -3198,58 +3182,58 @@
       "nonzero_reward_rounds": 1,
       "source_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/46124259069",
       "updated_at": "2026-11-28T08:11:59Z"
+    },
+    {
+      "action_rates": {
+        "A": 0.015625,
+        "B": 0.659375,
+        "BACKWARD": 0.18645833333333334,
+        "C": 0.030208333333333334,
+        "DOWN": 0.090625,
+        "FORWARD": 0.005208333333333333,
+        "UP": 0.0125
+      },
+      "independent_rounds": 48,
+      "nonzero_reward_rate": 0.020833333333333332,
+      "nonzero_reward_rounds": 1,
+      "source_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/46185954878",
+      "updated_at": "2026-11-28T20:48:20Z"
     }
   ],
   "latest_match": {
     "replay_url": "./data/replay-latest.json",
-    "run_id": "baseline-r239-zen-lud-ZEN-LUD",
-    "winner": "LUD"
+    "run_id": "baseline-r240-garnet-nez-GARNET-NEZ",
+    "winner": "GARNET"
   },
   "metrics": {
     "action_counts": {
-      "A": 8,
-      "B": 562,
-      "BACKWARD": 260,
-      "C": 33,
-      "DOWN": 58,
-      "FORWARD": 13,
-      "UP": 26
+      "A": 15,
+      "B": 633,
+      "BACKWARD": 179,
+      "C": 29,
+      "DOWN": 87,
+      "FORWARD": 5,
+      "UP": 12
     },
     "action_rates": {
-      "A": 0.008333333333333333,
-      "B": 0.5854166666666667,
-      "BACKWARD": 0.2708333333333333,
-      "C": 0.034375,
-      "DOWN": 0.06041666666666667,
-      "FORWARD": 0.013541666666666667,
-      "UP": 0.027083333333333334
+      "A": 0.015625,
+      "B": 0.659375,
+      "BACKWARD": 0.18645833333333334,
+      "C": 0.030208333333333334,
+      "DOWN": 0.090625,
+      "FORWARD": 0.005208333333333333,
+      "UP": 0.0125
     },
     "characters": {
       "GARNET": {
         "action_counts": {
-          "A": 4,
-          "B": 158,
-          "BACKWARD": 51,
-          "C": 5,
-          "DOWN": 12,
+          "A": 9,
+          "B": 152,
+          "BACKWARD": 42,
+          "C": 7,
+          "DOWN": 26,
           "FORWARD": 1,
-          "UP": 9
-        },
-        "decisions": 240,
-        "draws": 24,
-        "losses": 0,
-        "rounds": 24,
-        "wins": 0
-      },
-      "LUD": {
-        "action_counts": {
-          "A": 1,
-          "B": 122,
-          "BACKWARD": 82,
-          "C": 12,
-          "DOWN": 17,
-          "FORWARD": 4,
-          "UP": 2
+          "UP": 3
         },
         "decisions": 240,
         "draws": 23,
@@ -3257,15 +3241,14 @@
         "rounds": 24,
         "wins": 1
       },
-      "NEZ": {
+      "LUD": {
         "action_counts": {
-          "A": 2,
-          "B": 131,
-          "BACKWARD": 70,
-          "C": 7,
-          "DOWN": 17,
-          "FORWARD": 1,
-          "UP": 12
+          "A": 1,
+          "B": 171,
+          "BACKWARD": 41,
+          "C": 4,
+          "DOWN": 20,
+          "UP": 3
         },
         "decisions": 240,
         "draws": 24,
@@ -3273,19 +3256,35 @@
         "rounds": 24,
         "wins": 0
       },
-      "ZEN": {
+      "NEZ": {
         "action_counts": {
-          "A": 1,
-          "B": 151,
-          "BACKWARD": 57,
-          "C": 9,
-          "DOWN": 12,
-          "FORWARD": 7,
-          "UP": 3
+          "A": 4,
+          "B": 160,
+          "BACKWARD": 41,
+          "C": 7,
+          "DOWN": 24,
+          "FORWARD": 3,
+          "UP": 1
         },
         "decisions": 240,
         "draws": 23,
         "losses": 1,
+        "rounds": 24,
+        "wins": 0
+      },
+      "ZEN": {
+        "action_counts": {
+          "A": 1,
+          "B": 150,
+          "BACKWARD": 55,
+          "C": 11,
+          "DOWN": 17,
+          "FORWARD": 1,
+          "UP": 5
+        },
+        "decisions": 240,
+        "draws": 24,
+        "losses": 0,
         "rounds": 24,
         "wins": 0
       }
@@ -3309,10 +3308,10 @@
     "win": 1.0
   },
   "schema_version": 4,
-  "source_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/46124259069",
+  "source_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/46185954878",
   "spatial_visualization": {
     "available": false,
     "policy_access": false
   },
-  "updated_at": "2026-11-28T08:11:59Z"
+  "updated_at": "2026-11-28T20:48:20Z"
 }
