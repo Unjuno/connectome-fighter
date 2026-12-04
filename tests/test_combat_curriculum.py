@@ -52,8 +52,9 @@ def test_actual_trainer_finalizer_preserves_diagnostics_without_promoting(tmp_pa
     curriculum = training_curriculum(1496)
     namespace = {'Path': Path, 'json': json, 'result': result, 'update': update,
                  'curriculum': curriculum, 'now': lambda: 'software-fixture-time', 'out': tmp_path,
-                 'LEARNING_CREDIT_ID': 'R2f-credit-balanced-v1', 'learning_credit_sha256': 'a'*64,
-                 'REWARD': 'R2e-combat-v1'}
+                 'LEARNING_CREDIT_ID': 'R2g-local-damage-credit-v1', 'learning_credit_sha256': 'a'*64,
+                 'REWARD': 'R2e-combat-v1','MOTOR_CONTRACT':'p1-attack-button-tap-v1',
+                 'MOTOR_ATTACK_PULSE_FRAMES_P1':8}
     # Execute the actual production writer/finalizer, not a reimplementation.
     exec(compile(ast.Module(body=[write, *finalizer], type_ignores=[]), '<trainer-finalizer>', 'exec'), namespace)
     saved = json.loads((tmp_path / 'result.json').read_text())
@@ -61,7 +62,9 @@ def test_actual_trainer_finalizer_preserves_diagnostics_without_promoting(tmp_pa
     assert saved['status'] == status and saved['accepted_update'] is accepted
     assert saved['generation'] == 40 and saved['auto_promotion'] is False
     assert saved['training_curriculum'] == curriculum
-    assert saved['learning_credit_id'] == 'R2f-credit-balanced-v1'
+    assert saved['learning_credit_id'] == 'R2g-local-damage-credit-v1'
+    assert saved['motor_actuation_contract'] == 'p1-attack-button-tap-v1'
+    assert saved['motor_attack_pulse_frames_p1'] == 8
     assert saved['external_evaluation_reward_id'] == 'R2e-combat-v1'
     if has_update:
         assert saved['signal_summary'] == update['signals']
