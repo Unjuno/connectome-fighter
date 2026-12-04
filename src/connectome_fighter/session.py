@@ -7,10 +7,16 @@ from .trajectory import RoundLedger
 
 class Session:
     def __init__(self, policy: Policy, ledger: RoundLedger, player: bool,
-                 match_id: str, opponent_version: str, decision_interval: int = 4):
+                 match_id: str, opponent_version: str, decision_interval: int = 4,
+                 *, attack_pulse_frames: int = 0):
         player_index(player)
-        if decision_interval <= 0:
-            raise ValueError("decision_interval must be positive")
+        if type(decision_interval) is not int or decision_interval <= 0:
+            raise ValueError("decision_interval must be a positive integer")
+        if (type(attack_pulse_frames) is not int or attack_pulse_frames < 0
+                or (attack_pulse_frames and attack_pulse_frames >= decision_interval)):
+            raise ValueError("attack_pulse_frames must be zero or an integer strictly below decision_interval")
+        self.attack_pulse_frames = attack_pulse_frames
+        self._last_action: int | None = None
         self.policy, self.ledger, self.player = policy, ledger, player
         self.match_id, self.opponent_version = match_id, opponent_version
         self.interval = decision_interval
@@ -30,6 +36,7 @@ class Session:
             self.ledger.begin(self.match_id, obs.round_id, self.player, self.opponent_version)
             self.current_round = obs.round_id
             self.last_seen, self.last_decision = -1, -1
+            self._last_action = None
             self.keys = action_keys(Action.NEUTRAL, obs.facing_right)
         if obs.frame == self.last_seen:
             return self.keys.copy()
@@ -51,7 +58,18 @@ class Session:
                 telemetry = telemetry_fn()
             self.ledger.append(obs, decision, brain=telemetry, display=display)
             self.last_decision = obs.frame
+            self._last_action = int(decision.action)
             self.keys = action_keys(decision.action, obs.facing_right)
+        # A/B/C are button presses, not movement directions. Keeping their Key
+        # boolean true for a full 60-frame neural window (or across consecutive
+        # identical decisions) prevents a fresh press event. In this explicitly
+        # opt-in motor protocol, release the button after a fixed number of
+        # FightingICE frames; new neural decisions can then issue fresh presses.
+        # There is no new neural decision, game-state lookup, or extra reward.
+        if (self.attack_pulse_frames
+                and self._last_action in (int(Action.A), int(Action.B), int(Action.C))
+                and obs.frame - self.last_decision >= self.attack_pulse_frames):
+            self.keys = action_keys(Action.NEUTRAL, obs.facing_right)
         return self.keys.copy()
 
     def finish(self, round_id: int, hps: list[int], elapsed_frame: int) -> bool:
@@ -62,9 +80,11 @@ class Session:
         if done:
             self.keys = action_keys(Action.NEUTRAL, True)
             self.current_round, self.last_seen, self.last_decision = None, -1, -1
+            self._last_action = None
             self.policy.reset()
         return done
 
     def close(self, reason: str = "connection_closed_without_terminal_event") -> None:
         self.ledger.abort(reason)
+        self._last_action = None
         self.keys = action_keys(Action.NEUTRAL, True)
