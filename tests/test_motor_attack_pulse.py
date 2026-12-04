@@ -55,6 +55,10 @@ def test_repeated_attack_neural_decisions_produce_distinct_key_presses(action,ke
         assert all(keys[i*60+j][key] for j in range(8))
         assert all(not keys[i*60+j][key] for j in range(8,60))
     assert sum(bool(row[key]) for row in keys)==24
+    assert session.motor_actuation_stats=={
+        "attack_key_down_frames":24,"attack_key_released_frames":156,
+        "repeated_attack_decisions":2,
+    }
     # A stable neural decision is preserved; only the motor Key boolean pulses.
     assert all(row["requested_keys"][key] is True for row in ledger.records)
 
@@ -87,6 +91,10 @@ def test_new_key_press_after_skipped_frames_and_duplicate_callback():
     assert session.process(obs(61))["B"] is True
     assert session.process(obs(69))["B"] is False
     assert policy.decisions==2
+    assert session.motor_actuation_stats == {
+        'attack_key_down_frames':2,'attack_key_released_frames':2,
+        'repeated_attack_decisions':1,
+    }
 
 
 def test_round_reset_does_not_inherit_prior_hold():
@@ -98,7 +106,9 @@ def test_round_reset_does_not_inherit_prior_hold():
     assert session.process(obs(20))["C"] is False
     assert session.finish(0,[400,400],20) is True
     assert session._last_action is None
+    assert session.motor_actuation_stats['attack_key_down_frames']==1
     assert session.process(obs(1,round_id=1))["C"] is True
+    assert session.motor_actuation_stats['attack_key_down_frames']==2
 
 
 @pytest.mark.parametrize("bad",[-1,60,61,True,1.2,"8"])
