@@ -87,6 +87,44 @@ sign, unique synapse identity and no structural or learned modifications.
 The historical comparison is independent of the active R2g combat trainer;
 cache recovery is **not** reward optimization or a synthetic neural fixture.
 
+## P1 attack-button execution correction (experimental motor contract v1)
+
+The pinned MaleCNS/Shiu circuit decides once per 60 FightingICE frames. The
+legacy `Session.process` bridge holds the selected `Key` boolean until the
+next neural decision, and also across consecutive identical decisions. In a
+December 2026 real-game trace (run 47417985366, paired ZEN validation), the
+candidate selected **B on seven consecutive decisions**: the legacy bridge
+held the B key for **420 frames (7 game seconds)** with no HP damage in that
+interval. This is a verified actuation behavior, not proof that holding the
+button caused the lack of damage.
+
+Starting with the versioned `p1-attack-button-tap-v1` control protocol:
+
+- Only the **research candidate P1** in the real combat-training workflow
+  invokes `--attack-pulse-frames-p1 8`. A, B, or C is pressed for the first
+  eight game frames after each corresponding neural decision and then released.
+  The next neural decision can issue another distinct press, even if it selects
+  the identical attack button.
+- Directional movement, crouch, and jump are held as before. There are still
+  **60 FightingICE frames per neural decision** and the 20 ms Shiu network
+  window, the same sensory observations, and no additional neural actions.
+- The standard launcher defaults to zero attack-pulse frames and therefore
+  preserves canonical LIVE behavior. P2 remains canonical with no pulses.
+  `policy_version`, match status, before/after real-game metrics, immutable
+  candidate manifest, and public history explicitly record the distinct motor
+  protocol. Mismatched before/after protocols fail publication checks.
+- The R2g credit, unchanged R2e fixed three-opponent acceptance gate, Gen50
+  checkpoint bytes and approval status remain separate. The paired gate compares
+  identical motor semantics *within the same run*. Pre-change Gen50 R2e utility
+  and post-change utilities are **not directly comparable across protocols**.
+  Stronger play is unverified pending actual games and independent holdouts.
+
+This is a game-interface execution repair, not a claim that MaleCNS encodes
+biological attack keys. The physical frame-level input mapping and its
+8-frame pulse width are engineering choices. Because only one change is
+introduced, subsequent audits can identify whether valid combat contact
+improves without confounding a reward-weight or neural-architecture change.
+
 ## Assessment before claiming improvement
 
 The three-opponent before/after gate reduces selection pressure toward one fixed ZEN seed, but it remains a small deterministic validation suite and therefore is not held-out generalization evidence. The next assessment must use an independent seed set that never participates in publication decisions, plus baseline and archived opponents, role/character effects, win rate, damage differential, KO completion time conditional on winning, no-damage draws, and uncertainty intervals. A large terminal reward does not prove effective credit assignment. If contact remains rare, test action-decision interval and fixed sensor/motor routing as separate interventions rather than silently changing several variables together.
