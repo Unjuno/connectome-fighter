@@ -52,6 +52,9 @@ def main():
         raise ValueError('published R2g credit hash mismatch')
     if manifest.get('external_evaluation_reward_id')!='R2e-combat-v1':
         raise ValueError('canonical combat evaluation utility changed')
+    if (manifest.get('motor_actuation_contract')!='p1-attack-button-tap-v1'
+            or manifest.get('motor_attack_pulse_frames_p1')!=8):
+        raise ValueError('published candidate motor actuation protocol mismatch')
     name=spec['archive_file'];assert re.fullmatch(r'garnet-g[0-9]+-[a-f0-9]{16}\.tar\.gz',name)
     assert hashlib.sha256((root/name).read_bytes()).hexdigest()==manifest['archive_sha256']
     existence=subprocess.run(['gh','api',f'repos/{REPO}/releases/tags/combat-training-v1'],capture_output=True,text=True,timeout=30)
@@ -69,6 +72,10 @@ def main():
         entry=json.loads((root/filename).read_text())
         assert entry['video']['sha256']==hashlib.sha256((root/(phase+'.mp4')).read_bytes()).hexdigest()
         assert entry['auto_promotion'] is False and entry['policy_pixel_access'] is False
+        if (entry.get('motor_actuation_contract')!=manifest['motor_actuation_contract']
+                or entry.get('motor_attack_pulse_frames_p1')!=manifest['motor_attack_pulse_frames_p1']
+                or entry.get('evaluation',{}).get('motor_actuation_contract')!=manifest['motor_actuation_contract']):
+            raise ValueError('video evaluation motor input contract mismatched')
     upload_immutable(spec['video_tag'],[root/'before.mp4',root/'after.mp4',root/'evaluation-status.json',root/'evaluation-previous.json'])
     ensure_release('combat-training-v1','Combat reward v1 candidate')
     upload_immutable('combat-training-v1',[root/name])
