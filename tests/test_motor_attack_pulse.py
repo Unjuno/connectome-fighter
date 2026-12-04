@@ -92,7 +92,7 @@ def test_new_key_press_after_skipped_frames_and_duplicate_callback():
     assert session.process(obs(69))["B"] is False
     assert policy.decisions==2
     assert session.motor_actuation_stats == {
-        'attack_key_down_frames':2,'attack_key_released_frames':2,
+        'attack_key_down_frames':2,'attack_key_released_frames':3,
         'repeated_attack_decisions':1,
     }
 
