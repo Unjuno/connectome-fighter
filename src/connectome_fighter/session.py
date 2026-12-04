@@ -10,8 +10,8 @@ class Session:
                  match_id: str, opponent_version: str, decision_interval: int = 4,
                  *, attack_pulse_frames: int = 0):
         player_index(player)
-        if type(decision_interval) is not int or decision_interval <= 0:
-            raise ValueError("decision_interval must be a positive integer")
+        if decision_interval <= 0:
+            raise ValueError("decision_interval must be positive")
         if (type(attack_pulse_frames) is not int or attack_pulse_frames < 0
                 or (attack_pulse_frames and attack_pulse_frames >= decision_interval)):
             raise ValueError("attack_pulse_frames must be zero or an integer strictly below decision_interval")
