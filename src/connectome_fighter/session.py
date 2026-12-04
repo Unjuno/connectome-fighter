@@ -17,6 +17,13 @@ class Session:
             raise ValueError("attack_pulse_frames must be zero or an integer strictly below decision_interval")
         self.attack_pulse_frames = attack_pulse_frames
         self._last_action: int | None = None
+        # Game-frame input counts, not inferred fight outcomes. Preserve across
+        # completed rounds so a run can audit what Key booleans were emitted.
+        self._motor_stats = {
+            "attack_key_down_frames": 0,
+            "attack_key_released_frames": 0,
+            "repeated_attack_decisions": 0,
+        }
         self.policy, self.ledger, self.player = policy, ledger, player
         self.match_id, self.opponent_version = match_id, opponent_version
         self.interval = decision_interval
@@ -58,6 +65,10 @@ class Session:
                 telemetry = telemetry_fn()
             self.ledger.append(obs, decision, brain=telemetry, display=display)
             self.last_decision = obs.frame
+            if (self.attack_pulse_frames
+                    and int(decision.action) in (int(Action.A), int(Action.B), int(Action.C))
+                    and int(decision.action) == self._last_action):
+                self._motor_stats["repeated_attack_decisions"] += 1
             self._last_action = int(decision.action)
             self.keys = action_keys(decision.action, obs.facing_right)
         # A/B/C are button presses, not movement directions. Keeping their Key
@@ -70,7 +81,15 @@ class Session:
                 and self._last_action in (int(Action.A), int(Action.B), int(Action.C))
                 and obs.frame - self.last_decision >= self.attack_pulse_frames):
             self.keys = action_keys(Action.NEUTRAL, obs.facing_right)
+        if self.attack_pulse_frames and self._last_action in (int(Action.A), int(Action.B), int(Action.C)):
+            which = ("A", "B", "C")[self._last_action - int(Action.A)]
+            key = "attack_key_down_frames" if self.keys[which] else "attack_key_released_frames"
+            self._motor_stats[key] += 1
         return self.keys.copy()
+
+    @property
+    def motor_actuation_stats(self) -> dict[str, int]:
+        return dict(self._motor_stats)
 
     def finish(self, round_id: int, hps: list[int], elapsed_frame: int) -> bool:
         if self.current_round is None and self.ledger.round_id is None:
