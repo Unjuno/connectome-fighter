@@ -38,11 +38,14 @@ class FighterAI(AIInterface):
     def __init__(self, agent_name: str, policy: Policy, sink: Callable[[dict[str, Any]], None],
                  match_id: str, opponent_version: str, decision_interval: int = 4,
                  scales: ObservationScales = ObservationScales(), *, trainable: bool = True,
-                 decision_sink: Callable[[dict[str, Any]], None] | None = None):
+                 decision_sink: Callable[[dict[str, Any]], None] | None = None,
+                 attack_pulse_frames: int = 0):
         self.agent_name, self.policy = agent_name, policy
         self.ledger = RoundLedger(sink, trainable=trainable, decision_sink=decision_sink)
         self.match_prefix, self.opponent_version = match_id, opponent_version
         self.interval, self.scales = decision_interval, scales
+        # Legacy sessions are unchanged unless this P1-only experiment opts in.
+        self.attack_pulse_frames = attack_pulse_frames
         self.initializations = 0
         self.session: Session | None = None
         self.frame_data = None
@@ -63,7 +66,8 @@ class FighterAI(AIInterface):
         self.game_data = game_data
         self.session = Session(self.policy, self.ledger, player_number,
                                f"{self.match_prefix}-{self.initializations}",
-                               self.opponent_version, self.interval)
+                               self.opponent_version, self.interval,
+                               attack_pulse_frames=self.attack_pulse_frames)
         self.frame_data, self.key = None, Key()
 
     def get_information(self, frame_data, is_control: bool):
