@@ -47,6 +47,10 @@ def validate_status(status: dict[str, Any]) -> None:
             raise ValueError("candidate external evaluation reward mismatch")
         if not SHA256_RE.fullmatch(str(status.get("learning_credit_sha256", ""))):
             raise ValueError("candidate learning credit hash is invalid")
+    motor=status.get("motor_actuation_contract")
+    if motor is not None:
+        if motor!="p1-attack-button-tap-v1" or status.get("motor_attack_pulse_frames_p1")!=8:
+            raise ValueError("unknown research-candidate motor actuation protocol")
     source = str(status.get("source_run_url", ""))
     if not source.startswith("https://github.com/Unjuno/connectome-fighter/actions/runs/"):
         raise ValueError("candidate source_run_url is outside the canonical Actions ledger")
