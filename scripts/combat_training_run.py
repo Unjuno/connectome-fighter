@@ -195,6 +195,14 @@ else:
         assert status['readout_contract']==READOUT_CONTRACT and status['readout_game_state_used'] is False
         assert status['motor_actuation_contract']==MOTOR_CONTRACT
         assert status['attack_pulse_frames']==[MOTOR_ATTACK_PULSE_FRAMES_P1,0]
+        motor_stats=status['motor_actuation_stats']
+        assert len(motor_stats)==2 and all(isinstance(x,dict) for x in motor_stats)
+        for row in motor_stats:
+            assert all(type(row.get(k)) is int and row[k]>=0 for k in (
+                'attack_key_down_frames','attack_key_released_frames','repeated_attack_decisions'
+            ))
+        assert motor_stats[1]['attack_key_down_frames']==0
+        assert motor_stats[1]['attack_key_released_frames']==0
         assert status['learning_performed'] is False and status['trace_trainable'] is train
         assert status['completed_rounds_per_agent']==[1,1]
         assert len(status['workers'])==2 and all(w['neurons']==156675 and w['synapses']==6025920 for w in status['workers'])
