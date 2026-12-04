@@ -218,6 +218,7 @@ else:
                 'no_damage_draw':hps==[400,400], 'decision_count':len(transitions),
                 'readout_mode':READOUT_MODE,'readout_contract':READOUT_CONTRACT,
                 'motor_actuation_contract':MOTOR_CONTRACT,'attack_pulse_frames_p1':MOTOR_ATTACK_PULSE_FRAMES_P1,
+                'motor_actuation_stats':motor_stats,
                 'requested_action_counts':dict(Counter(str(t['action']) for t in transitions))}
     def evaluate_suite(prefix,adapter):
         rows=[]
