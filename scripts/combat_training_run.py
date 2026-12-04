@@ -30,6 +30,8 @@ CREDIT_CONFIG = ROOT/'configs/reward_r2g_local_damage_credit_v1.json'
 REPO = 'Unjuno/connectome-fighter'
 READOUT_MODE = 'ema-residual'
 READOUT_CONTRACT = 'malecns-temporal-readout-v1'
+MOTOR_ATTACK_PULSE_FRAMES_P1 = 8  # opt-in for candidate P1 only
+MOTOR_CONTRACT = 'p1-attack-button-tap-v1'
 MATCH_STATUS = 'COMPLETED_WITH_VALIDATED_EXPERIMENTAL_READOUT_TRACES'
 SCHEDULE_CONTRACT = {
     'mode': 'start-anchored-30-minute-self-chain',
@@ -179,7 +181,8 @@ else:
                     if 'Socket server is started' in (out/(name+'-game.log')).read_text(errors='replace'):break
                     time.sleep(.5)
                 else:raise TimeoutError('game startup timeout')
-                cmd=[bridge,runtime/'repo/scripts/run_game_malecns_lif.py','--host','127.0.0.1','--port','31415','--character-p1','GARNET','--character-p2',opponent,'--seed-p1',str(seed1),'--seed-p2',str(seed2),'--reference-python',wrapper,'--reference-model',runtime/'shiu/model.py','--adapter-dir',base,'--adapter-dir-p1',adapter,'--interface',runtime/'data/interface.json','--decision-interval','60','--readout-mode-p1',READOUT_MODE,'--readout-mode-p2','canonical','--games','1','--expected-rounds','1','--timeout',str(max(1,min(600,int(deadline-time.monotonic())))),'--run-id',name,'--out',out/'matches']
+                cmd=[bridge,runtime/'repo/scripts/run_game_malecns_lif.py','--host','127.0.0.1','--port','31415','--character-p1','GARNET','--character-p2',opponent,'--seed-p1',str(seed1),'--seed-p2',str(seed2),'--reference-python',wrapper,'--reference-model',runtime/'shiu/model.py','--adapter-dir',base,'--adapter-dir-p1',adapter,'--interface',runtime/'data/interface.json','--decision-interval','60','--readout-mode-p1',READOUT_MODE,'--readout-mode-p2','canonical',
+                     '--attack-pulse-frames-p1',str(MOTOR_ATTACK_PULSE_FRAMES_P1),'--games','1','--expected-rounds','1','--timeout',str(max(1,min(600,int(deadline-time.monotonic())))),'--run-id',name,'--out',out/'matches']
                 if train: cmd+=['--trainable-trace']
                 if video: cmd+=['--spectator-video',out/(name+'.mp4'),'--spectator-fps','10']
                 run(cmd,name)
@@ -190,6 +193,16 @@ else:
         assert status['canonical'] is False
         assert status['readout_modes']==[READOUT_MODE,'canonical']
         assert status['readout_contract']==READOUT_CONTRACT and status['readout_game_state_used'] is False
+        assert status['motor_actuation_contract']==MOTOR_CONTRACT
+        assert status['attack_pulse_frames']==[MOTOR_ATTACK_PULSE_FRAMES_P1,0]
+        motor_stats=status['motor_actuation_stats']
+        assert len(motor_stats)==2 and all(isinstance(x,dict) for x in motor_stats)
+        for row in motor_stats:
+            assert all(type(row.get(k)) is int and row[k]>=0 for k in (
+                'attack_key_down_frames','attack_key_released_frames','repeated_attack_decisions'
+            ))
+        assert motor_stats[1]['attack_key_down_frames']==0
+        assert motor_stats[1]['attack_key_released_frames']==0
         assert status['learning_performed'] is False and status['trace_trainable'] is train
         assert status['completed_rounds_per_agent']==[1,1]
         assert len(status['workers'])==2 and all(w['neurons']==156675 and w['synapses']==6025920 for w in status['workers'])
@@ -204,6 +217,8 @@ else:
                 'damage_dealt_hp':max(0,initial['p2']['hp']-hps[1]),'damage_taken_hp':max(0,initial['p1']['hp']-hps[0]),
                 'no_damage_draw':hps==[400,400], 'decision_count':len(transitions),
                 'readout_mode':READOUT_MODE,'readout_contract':READOUT_CONTRACT,
+                'motor_actuation_contract':MOTOR_CONTRACT,'attack_pulse_frames_p1':MOTOR_ATTACK_PULSE_FRAMES_P1,
+                'motor_actuation_stats':motor_stats,
                 'requested_action_counts':dict(Counter(str(t['action']) for t in transitions))}
     def evaluate_suite(prefix,adapter):
         rows=[]
@@ -216,6 +231,8 @@ else:
     write(out/'environment.json',{'started_at':started,'tested_commit':os.environ.get('GITHUB_SHA'),
           'python':sys.version,'runtime_manifest':manifest,'reward':REWARD,'learning_credit_id':LEARNING_CREDIT_ID,'learning_credit_sha256':learning_credit_sha256,'game_frames':3600,'decision_interval_frames':60,
           'readout_mode_p1':READOUT_MODE,'readout_mode_p2':'canonical','readout_contract':READOUT_CONTRACT,
+          'motor_actuation_contract':MOTOR_CONTRACT,'motor_attack_pulse_frames_p1':MOTOR_ATTACK_PULSE_FRAMES_P1,
+          'performance_protocol_boundary':'Paired R2e evaluations use the same motor protocol within each run; historical key-hold utility is not directly comparable.',
           'legacy_evaluation':LEGACY_EVALUATION,'acceptance_validation_suite':VALIDATION_SUITE,
           'training_curriculum':curriculum,
           'synthetic_neural_fixture':False,'candidate_only':True,'auto_promotion':False,
@@ -261,6 +278,7 @@ else:
             })
         gate=paired_evaluation_suite_gate(gate_cases,reward_config)
         gate.update({'protocol':'fixed-three-opponent-validation-v1','external_evaluation_reward_id':REWARD,
+                     'motor_actuation_contract':MOTOR_CONTRACT,'motor_attack_pulse_frames_p1':MOTOR_ATTACK_PULSE_FRAMES_P1,
                      'learning_credit_id':LEARNING_CREDIT_ID,
                      'parent_generation':generation,'proposed_generation':meta['generation'],
                      'parent_state_sha256':parent['state_sha256'],'proposed_state_sha256':after_hash})
@@ -300,6 +318,7 @@ else:
             alt_gate=paired_evaluation_suite_gate(alt_cases,reward_config)
             alt_gate.update({'protocol':'fixed-three-opponent-validation-v1',
                              'external_evaluation_reward_id':REWARD,
+                             'motor_actuation_contract':MOTOR_CONTRACT,'motor_attack_pulse_frames_p1':MOTOR_ATTACK_PULSE_FRAMES_P1,
                              'learning_credit_id':LEARNING_CREDIT_ID,
                              'proposal_step_scheme':step_info['kind'],
                              'proposal_step_scale':step_info['step_scale'],
@@ -366,6 +385,7 @@ else:
                  'opponent':opponent,'source_kind':'combat-training-v1-r2g-local-damage-credit',
                 'source_run_url':run_url,'served_by_vercel':False,'auto_promotion':False,'updated_at':now(),
                 'readout_mode':READOUT_MODE,'readout_contract':READOUT_CONTRACT,
+                'motor_actuation_contract':MOTOR_CONTRACT,'motor_attack_pulse_frames_p1':MOTOR_ATTACK_PULSE_FRAMES_P1,
                 'match_status':MATCH_STATUS,'signal_summary':update['signals'],'update_summary':update['updates'],
                  'credit_attribution':update.get('credit_attribution'),
                 'parent_generation':generation,'parent_reward_id':parent['reward_id'],'parent_state_sha256':parent['state_sha256'],
@@ -392,8 +412,9 @@ else:
                          'external_evaluation_reward_id':REWARD,
                          'learning_credit_id':LEARNING_CREDIT_ID if phase=='after' else parent.get('learning_credit_id'),
                         'readout_mode':READOUT_MODE,'readout_contract':READOUT_CONTRACT,
+                        'motor_actuation_contract':MOTOR_CONTRACT,'motor_attack_pulse_frames_p1':MOTOR_ATTACK_PULSE_FRAMES_P1,
                         'evaluated_at':now(),'source_training_run_url':run_url,'comparison_phase':phase,
-                        'evaluation':{'protocol':'fixed-full-round-v2','rounds':1,'fixed_opponent':True,'seed_p1':800101,'seed_p2':20202,'round_frame_limit':3600,'nominal_game_fps':60,'configured_round_limit_seconds':60,'decision_interval_frames':60},
+                        'evaluation':{'protocol':'fixed-full-round-v2','motor_actuation_contract':MOTOR_CONTRACT,'motor_attack_pulse_frames_p1':MOTOR_ATTACK_PULSE_FRAMES_P1,'rounds':1,'fixed_opponent':True,'seed_p1':800101,'seed_p2':20202,'round_frame_limit':3600,'nominal_game_fps':60,'configured_round_limit_seconds':60,'decision_interval_frames':60},
                         'result':metrics,'video':{'asset_url':f'https://github.com/{REPO}/releases/download/{video_tag}/{phase}.mp4','codec':'h264','width':960,'height':640,'fps':10,'duration_seconds':duration,'bytes':video.stat().st_size,'sha256':sha(video)},
                         'interpretation_boundary':'Actual frozen before/after legacy ZEN comparability anchor using the held-out-selected EMA-residual P1 readout. Candidate acceptance uses a separate fixed ZEN/LUD/NEZ validation suite; this replay is not proof of generalization or production LIVE.'}
             write(publish/('evaluation-status.json' if phase=='after' else 'evaluation-previous.json'),evaluation)
@@ -411,6 +432,8 @@ else:
         result['learning_credit_id']=LEARNING_CREDIT_ID
         result['learning_credit_sha256']=learning_credit_sha256
         result['external_evaluation_reward_id']=REWARD
+        result['motor_actuation_contract']=MOTOR_CONTRACT
+        result['motor_attack_pulse_frames_p1']=MOTOR_ATTACK_PULSE_FRAMES_P1
         result['training_curriculum']=curriculum
         if update is not None:
             result['signal_summary']=update.get('signals',{})

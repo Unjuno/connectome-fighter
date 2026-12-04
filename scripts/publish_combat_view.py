@@ -35,6 +35,22 @@ def validate_payload(payload: dict) -> dict:
             raise ValueError('after-evaluation credit provenance mismatch')
         if payload['evaluation-previous.json'].get('learning_credit_id')!=status.get('parent_learning_credit_id'):
             raise ValueError('before-evaluation credit provenance mismatch')
+    motor=status.get('motor_actuation_contract')
+    if motor is not None:
+        if motor != 'p1-attack-button-tap-v1' or status.get('motor_attack_pulse_frames_p1') != 8:
+            raise ValueError('unrecognized candidate motor actuation')
+        gate=status.get('acceptance_gate') or {}
+        if (gate.get('motor_actuation_contract') != motor
+                or gate.get('motor_attack_pulse_frames_p1') != 8):
+            raise ValueError('candidate acceptance gate motor protocol mismatch')
+        for name in ('evaluation-status.json','evaluation-previous.json'):
+            entry=payload[name]
+            details=entry.get('evaluation') or {}
+            if (entry.get('motor_actuation_contract') != motor
+                    or entry.get('motor_attack_pulse_frames_p1') != 8
+                    or details.get('motor_actuation_contract') != motor
+                    or details.get('motor_attack_pulse_frames_p1') != 8):
+                raise ValueError('frozen paired evaluation motor actuation mismatch')
     if type(status.get('parent_generation')) is not int or status['generation'] != status['parent_generation'] + 1:
         raise ValueError('invalid parent generation')
     for name, phase, generation, digest in (

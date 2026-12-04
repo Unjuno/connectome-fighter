@@ -84,3 +84,39 @@ def test_concurrent_newer_candidate_is_never_overwritten(tmp_path):
         run(seed,'add','.');run(seed,'commit','-m','newer candidate');run(seed,'push','origin','main')
     with pytest.raises(ValueError):m.publish(worker,payload(),before_push=intervene)
     run(seed,'pull','--ff-only');assert json.loads((seed/'site/data/training-status.json').read_text())['generation']==11
+
+
+def motor_bound_payload():
+    p=payload()
+    contract="p1-attack-button-tap-v1"
+    p['training-status.json']['motor_actuation_contract']=contract
+    p['training-status.json']['motor_attack_pulse_frames_p1']=8
+    p['training-status.json']['acceptance_gate']={
+        'motor_actuation_contract':contract,'motor_attack_pulse_frames_p1':8,
+    }
+    for name in ('evaluation-status.json','evaluation-previous.json'):
+        p[name]['motor_actuation_contract']=contract
+        p[name]['motor_attack_pulse_frames_p1']=8
+        p[name]['evaluation'].update({
+            'motor_actuation_contract':contract,'motor_attack_pulse_frames_p1':8,
+        })
+    return p
+
+
+def test_frozen_paired_published_motor_protocol_is_version_bound():
+    m.validate_payload(motor_bound_payload())
+
+
+@pytest.mark.parametrize('field,patch',[
+    ('status_protocol',lambda p:p['training-status.json'].update(motor_actuation_contract='legacy-held-keys')),
+    ('status_frames',lambda p:p['training-status.json'].update(motor_attack_pulse_frames_p1=12)),
+    ('gate_protocol',lambda p:p['training-status.json']['acceptance_gate'].update(motor_actuation_contract='legacy-held-keys')),
+    ('after_frames',lambda p:p['evaluation-status.json'].update(motor_attack_pulse_frames_p1=0)),
+    ('before_protocol',lambda p:p['evaluation-previous.json'].update(motor_actuation_contract='legacy-held-keys')),
+    ('before_nested',lambda p:p['evaluation-previous.json']['evaluation'].update(motor_actuation_contract='legacy-held-keys')),
+])
+def test_reject_mixed_p1_motor_protocols(field,patch):
+    p=motor_bound_payload()
+    patch(p)
+    with pytest.raises(ValueError,match='motor'):
+        m.validate_payload(p)
