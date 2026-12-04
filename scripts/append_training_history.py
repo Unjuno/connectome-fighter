@@ -70,6 +70,8 @@ def compact_entry(status: dict[str, Any]) -> dict[str, Any]:
         "learning_credit_id": status.get("learning_credit_id"),
         "learning_credit_sha256": status.get("learning_credit_sha256"),
         "external_evaluation_reward_id": status.get("external_evaluation_reward_id", status.get("reward_id")),
+        "motor_actuation_contract": status.get("motor_actuation_contract"),
+        "motor_attack_pulse_frames_p1": status.get("motor_attack_pulse_frames_p1"),
         "signal_summary": status.get("signal_summary") or {},
         "update_summary": status.get("update_summary") or {},
         "credit_attribution": status.get("credit_attribution") or {},
