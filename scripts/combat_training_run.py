@@ -405,7 +405,7 @@ else:
                         'readout_mode':READOUT_MODE,'readout_contract':READOUT_CONTRACT,
                         'motor_actuation_contract':MOTOR_CONTRACT,'motor_attack_pulse_frames_p1':MOTOR_ATTACK_PULSE_FRAMES_P1,
                         'evaluated_at':now(),'source_training_run_url':run_url,'comparison_phase':phase,
-                        'evaluation':{'protocol':'fixed-full-round-v2','rounds':1,'fixed_opponent':True,'seed_p1':800101,'seed_p2':20202,'round_frame_limit':3600,'nominal_game_fps':60,'configured_round_limit_seconds':60,'decision_interval_frames':60},
+                        'evaluation':{'protocol':'fixed-full-round-v2','motor_actuation_contract':MOTOR_CONTRACT,'motor_attack_pulse_frames_p1':MOTOR_ATTACK_PULSE_FRAMES_P1,'rounds':1,'fixed_opponent':True,'seed_p1':800101,'seed_p2':20202,'round_frame_limit':3600,'nominal_game_fps':60,'configured_round_limit_seconds':60,'decision_interval_frames':60},
                         'result':metrics,'video':{'asset_url':f'https://github.com/{REPO}/releases/download/{video_tag}/{phase}.mp4','codec':'h264','width':960,'height':640,'fps':10,'duration_seconds':duration,'bytes':video.stat().st_size,'sha256':sha(video)},
                         'interpretation_boundary':'Actual frozen before/after legacy ZEN comparability anchor using the held-out-selected EMA-residual P1 readout. Candidate acceptance uses a separate fixed ZEN/LUD/NEZ validation suite; this replay is not proof of generalization or production LIVE.'}
             write(publish/('evaluation-status.json' if phase=='after' else 'evaluation-previous.json'),evaluation)
