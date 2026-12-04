@@ -51,6 +51,8 @@ def main() -> int:
                    help="P1 output-group readout; residual modes use neural history only")
     p.add_argument("--readout-mode-p2", choices=READOUT_MODES, default="canonical",
                    help="P2 output-group readout; residual modes use neural history only")
+    p.add_argument("--attack-pulse-frames-p1", type=int, default=0,
+                   help="P1-only experimental A/B/C key-tap duration in game frames; 0 preserves legacy hold")
     p.add_argument("--games", type=int, default=1)
     p.add_argument("--expected-rounds", type=int, default=1)
     p.add_argument("--timeout", type=float, default=900.0)
@@ -74,6 +76,8 @@ def main() -> int:
         p.error("games/rounds/timeout must be positive")
     if args.decision_interval <= 0 or not 1 <= args.port <= 65535 or args.spectator_fps <= 0:
         p.error("invalid decision interval, port, or spectator fps")
+    if args.attack_pulse_frames_p1 < 0 or (args.attack_pulse_frames_p1 and args.attack_pulse_frames_p1 >= args.decision_interval):
+        p.error("P1 attack button pulse must be zero or shorter than the neural decision interval")
     if args.spectator_video is not None and args.games != 1:
         p.error("spectator-video currently requires --games 1")
     run_id = args.run_id or ("malecns-" + uuid.uuid4().hex[:10])
@@ -102,6 +106,10 @@ def main() -> int:
         "characters": [args.character_p1, args.character_p2],
         "seeds": [args.seed_p1, args.seed_p2],
         "decision_interval_frames": args.decision_interval,
+        "attack_pulse_frames": [args.attack_pulse_frames_p1, 0],
+        "motor_actuation_contract": (
+            "p1-attack-button-tap-v1" if args.attack_pulse_frames_p1 else "legacy-held-keys"
+        ),
         "readout_modes": readout_modes,
         "readout_contract": "canonical-worker-action" if canonical_control else "malecns-temporal-readout-v1",
         "readout_game_state_used": False,
@@ -155,12 +163,17 @@ def main() -> int:
                 run_id=f"{run_id}-p{i}",
             )
             policy = base_policy if readout_mode == "canonical" else TemporalReadoutPolicy(base_policy, readout_mode)
+            # Motor execution is explicitly versioned apart from the invariant
+            # Shiu neuron dynamics and the unmodified temporal spike readout.
+            if i == 1 and args.attack_pulse_frames_p1:
+                policy.version += f"-motor-tap{args.attack_pulse_frames_p1}-v1"
             policies.append(policy)
             status["character_adapters"].append({
                 "character": character,
                 "adapter": adapter_manifest.get("adapter"),
                 "plasticity": plasticity,
                 "readout_mode": readout_mode,
+                "attack_pulse_frames": args.attack_pulse_frames_p1 if i == 1 else 0,
             })
         status["workers"] = [p.worker_ready for p in policies]
         status["interface_sha256"] = interface_hash
@@ -191,6 +204,7 @@ def main() -> int:
                 decision_interval=args.decision_interval,
                 trainable=bool(args.trainable_trace),
                 decision_sink=spectator_sink(i + 1, characters[i]),
+                attack_pulse_frames=args.attack_pulse_frames_p1 if i == 0 else 0,
             )
             for i in range(2)
         ]
