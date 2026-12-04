@@ -295,6 +295,9 @@ def main() -> int:
             status["spectator"] = recorder.summary()
         status["completed_rounds_per_agent"] = [a.ledger.completed for a in agents]
         status["live_telemetry_observer_errors"] = [a.ledger.decision_sink_errors for a in agents]
+        status["motor_actuation_stats"] = [
+            a.session.motor_actuation_stats if a.session is not None else None for a in agents
+        ]
         status["finished_at_utc"] = now_utc()
         status["exit_code"] = code
         write_json(out / "status.json", status)
