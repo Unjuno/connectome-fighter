@@ -3,22 +3,6 @@
   "history": [
     {
       "action_rates": {
-        "A": 0.010416666666666666,
-        "B": 0.6479166666666667,
-        "BACKWARD": 0.184375,
-        "C": 0.03333333333333333,
-        "DOWN": 0.096875,
-        "FORWARD": 0.009375,
-        "UP": 0.017708333333333333
-      },
-      "independent_rounds": 48,
-      "nonzero_reward_rate": 0.0,
-      "nonzero_reward_rounds": 0,
-      "source_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/36062584466",
-      "updated_at": "2026-09-24T21:42:22Z"
-    },
-    {
-      "action_rates": {
         "A": 0.009375,
         "B": 0.6114583333333333,
         "BACKWARD": 0.240625,
@@ -3198,41 +3182,58 @@
       "nonzero_reward_rounds": 0,
       "source_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/48134794000",
       "updated_at": "2026-12-08T18:55:09Z"
+    },
+    {
+      "action_rates": {
+        "A": 0.013541666666666667,
+        "B": 0.625,
+        "BACKWARD": 0.209375,
+        "C": 0.03958333333333333,
+        "DOWN": 0.090625,
+        "FORWARD": 0.013541666666666667,
+        "UP": 0.008333333333333333
+      },
+      "independent_rounds": 48,
+      "nonzero_reward_rate": 0.0,
+      "nonzero_reward_rounds": 0,
+      "source_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/48294232116",
+      "updated_at": "2026-12-09T11:49:11Z"
     }
   ],
   "latest_match": {
     "replay_url": "./data/replay-latest.json",
-    "run_id": "baseline-r255-zen-nez-ZEN-NEZ",
+    "run_id": "baseline-r256-zen-nez-ZEN-NEZ",
     "winner": "DRAW"
   },
   "metrics": {
     "action_counts": {
-      "A": 7,
-      "B": 604,
+      "A": 13,
+      "B": 600,
       "BACKWARD": 201,
-      "C": 39,
+      "C": 38,
       "DOWN": 87,
-      "FORWARD": 14,
+      "FORWARD": 13,
       "UP": 8
     },
     "action_rates": {
-      "A": 0.007291666666666667,
-      "B": 0.6291666666666667,
+      "A": 0.013541666666666667,
+      "B": 0.625,
       "BACKWARD": 0.209375,
-      "C": 0.040625,
+      "C": 0.03958333333333333,
       "DOWN": 0.090625,
-      "FORWARD": 0.014583333333333334,
+      "FORWARD": 0.013541666666666667,
       "UP": 0.008333333333333333
     },
     "characters": {
       "GARNET": {
         "action_counts": {
-          "A": 4,
-          "B": 162,
-          "BACKWARD": 28,
-          "C": 5,
-          "DOWN": 37,
-          "FORWARD": 4
+          "A": 9,
+          "B": 165,
+          "BACKWARD": 29,
+          "C": 14,
+          "DOWN": 20,
+          "FORWARD": 1,
+          "UP": 2
         },
         "decisions": 240,
         "draws": 24,
@@ -3242,11 +3243,11 @@
       },
       "LUD": {
         "action_counts": {
-          "B": 132,
-          "BACKWARD": 77,
-          "C": 15,
-          "DOWN": 15,
-          "FORWARD": 1
+          "B": 158,
+          "BACKWARD": 51,
+          "C": 4,
+          "DOWN": 24,
+          "UP": 3
         },
         "decisions": 240,
         "draws": 24,
@@ -3256,13 +3257,11 @@
       },
       "NEZ": {
         "action_counts": {
-          "A": 2,
-          "B": 165,
-          "BACKWARD": 40,
-          "C": 11,
-          "DOWN": 11,
-          "FORWARD": 5,
-          "UP": 6
+          "B": 140,
+          "BACKWARD": 66,
+          "C": 9,
+          "DOWN": 19,
+          "FORWARD": 6
         },
         "decisions": 240,
         "draws": 24,
@@ -3272,13 +3271,13 @@
       },
       "ZEN": {
         "action_counts": {
-          "A": 1,
-          "B": 145,
-          "BACKWARD": 56,
-          "C": 8,
+          "A": 4,
+          "B": 137,
+          "BACKWARD": 55,
+          "C": 11,
           "DOWN": 24,
-          "FORWARD": 4,
-          "UP": 2
+          "FORWARD": 6,
+          "UP": 3
         },
         "decisions": 240,
         "draws": 24,
@@ -3306,10 +3305,10 @@
     "win": 1.0
   },
   "schema_version": 4,
-  "source_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/48134794000",
+  "source_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/48294232116",
   "spatial_visualization": {
     "available": false,
     "policy_access": false
   },
-  "updated_at": "2026-12-08T18:55:09Z"
+  "updated_at": "2026-12-09T11:49:11Z"
 }
