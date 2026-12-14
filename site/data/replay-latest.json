@@ -5,271 +5,88 @@
     {
       "frame": 1,
       "p1": {
-        "action": "B",
+        "action": "FORWARD",
         "brain": {
           "group_spike_counts": {
             "A": 2,
-            "B": 8,
+            "B": 5,
             "BACKWARD": 5,
-            "C": 2,
-            "DOWN": 4,
-            "FORWARD": 2,
-            "UP": 1
+            "C": 1,
+            "DOWN": 5,
+            "FORWARD": 5,
+            "UP": 0
           },
           "membrane_summary": {
-            "g_max_mV": 69.13817425495962,
-            "g_mean_mV": -0.14772036804500924,
-            "g_min_mV": -280.1696123090591,
+            "g_max_mV": 263.7130270537287,
+            "g_mean_mV": 0.06698581301919306,
+            "g_min_mV": -349.3380157149648,
             "v_max_mV": 16.75,
-            "v_mean_mV": -52.00603301614305,
-            "v_min_mV": -91.02640978213951
+            "v_mean_mV": -51.98182995044405,
+            "v_min_mV": -123.98600409547885
           },
           "top_bodies": [
             {
-              "body_id": 813653,
+              "body_id": 222873418,
               "relative": 1.0,
-              "spikes": 9
-            },
-            {
-              "body_id": 821230,
-              "relative": 0.8888888888888888,
               "spikes": 8
             },
             {
-              "body_id": 804983,
-              "relative": 0.7777777777777778,
+              "body_id": 520917,
+              "relative": 0.875,
               "spikes": 7
-            },
-            {
-              "body_id": 818347,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 906499,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 818728,
-              "relative": 0.6666666666666666,
-              "spikes": 6
-            },
-            {
-              "body_id": 812919,
-              "relative": 0.6666666666666666,
-              "spikes": 6
-            },
-            {
-              "body_id": 825524,
-              "relative": 0.6666666666666666,
-              "spikes": 6
-            },
-            {
-              "body_id": 333565,
-              "relative": 0.6666666666666666,
-              "spikes": 6
-            },
-            {
-              "body_id": 293507,
-              "relative": 0.6666666666666666,
-              "spikes": 6
-            },
-            {
-              "body_id": 814863,
-              "relative": 0.5555555555555556,
-              "spikes": 5
-            },
-            {
-              "body_id": 809798,
-              "relative": 0.5555555555555556,
-              "spikes": 5
-            }
-          ],
-          "total_spikes": 575
-        },
-        "hp": 400,
-        "speed_x": 0,
-        "speed_y": 0,
-        "x": 240,
-        "y": 537
-      },
-      "p2": {
-        "action": "B",
-        "brain": {
-          "group_spike_counts": {
-            "A": 1,
-            "B": 5,
-            "BACKWARD": 4,
-            "C": 1,
-            "DOWN": 3,
-            "FORWARD": 2,
-            "UP": 3
-          },
-          "membrane_summary": {
-            "g_max_mV": 144.8059032425418,
-            "g_mean_mV": 0.02408200662873796,
-            "g_min_mV": -186.1529702213363,
-            "v_max_mV": 16.75,
-            "v_mean_mV": -52.00168645460819,
-            "v_min_mV": -103.76962574989444
-          },
-          "top_bodies": [
-            {
-              "body_id": 823510,
-              "relative": 1.0,
-              "spikes": 10
-            },
-            {
-              "body_id": 816645,
-              "relative": 0.7,
-              "spikes": 7
-            },
-            {
-              "body_id": 807664,
-              "relative": 0.6,
-              "spikes": 6
-            },
-            {
-              "body_id": 333565,
-              "relative": 0.6,
-              "spikes": 6
-            },
-            {
-              "body_id": 820120,
-              "relative": 0.6,
-              "spikes": 6
-            },
-            {
-              "body_id": 336332,
-              "relative": 0.6,
-              "spikes": 6
-            },
-            {
-              "body_id": 111529,
-              "relative": 0.5,
-              "spikes": 5
-            },
-            {
-              "body_id": 346302680,
-              "relative": 0.5,
-              "spikes": 5
-            },
-            {
-              "body_id": 815917,
-              "relative": 0.5,
-              "spikes": 5
-            },
-            {
-              "body_id": 819973,
-              "relative": 0.5,
-              "spikes": 5
-            },
-            {
-              "body_id": 521399,
-              "relative": 0.5,
-              "spikes": 5
-            },
-            {
-              "body_id": 910233,
-              "relative": 0.5,
-              "spikes": 5
-            }
-          ],
-          "total_spikes": 618
-        },
-        "hp": 400,
-        "speed_x": 0,
-        "speed_y": 0,
-        "x": 720,
-        "y": 537
-      }
-    },
-    {
-      "frame": 61,
-      "p1": {
-        "action": "B",
-        "brain": {
-          "group_spike_counts": {
-            "A": 17,
-            "B": 21,
-            "BACKWARD": 19,
-            "C": 21,
-            "DOWN": 19,
-            "FORWARD": 19,
-            "UP": 20
-          },
-          "membrane_summary": {
-            "g_max_mV": 295.8070069152249,
-            "g_mean_mV": -0.04591307197784504,
-            "g_min_mV": -388.34796081952175,
-            "v_max_mV": 16.75,
-            "v_mean_mV": -52.3060596006667,
-            "v_min_mV": -204.29406613030758
-          },
-          "top_bodies": [
-            {
-              "body_id": 814343,
-              "relative": 1.0,
-              "spikes": 6
-            },
-            {
-              "body_id": 815419,
-              "relative": 1.0,
-              "spikes": 6
-            },
-            {
-              "body_id": 806491,
-              "relative": 1.0,
-              "spikes": 6
             },
             {
               "body_id": 816869,
-              "relative": 1.0,
+              "relative": 0.75,
               "spikes": 6
             },
             {
-              "body_id": 214285,
-              "relative": 1.0,
+              "body_id": 413665,
+              "relative": 0.75,
               "spikes": 6
             },
             {
-              "body_id": 823510,
-              "relative": 1.0,
+              "body_id": 157828,
+              "relative": 0.75,
               "spikes": 6
             },
             {
-              "body_id": 138625,
-              "relative": 1.0,
+              "body_id": 123771,
+              "relative": 0.75,
               "spikes": 6
             },
             {
-              "body_id": 205974,
-              "relative": 0.8333333333333334,
+              "body_id": 293411,
+              "relative": 0.75,
+              "spikes": 6
+            },
+            {
+              "body_id": 807664,
+              "relative": 0.625,
               "spikes": 5
             },
             {
-              "body_id": 160435,
-              "relative": 0.8333333333333334,
+              "body_id": 818292,
+              "relative": 0.625,
               "spikes": 5
             },
             {
-              "body_id": 10140,
-              "relative": 0.8333333333333334,
+              "body_id": 143937,
+              "relative": 0.625,
               "spikes": 5
             },
             {
-              "body_id": 530777,
-              "relative": 0.8333333333333334,
+              "body_id": 813653,
+              "relative": 0.625,
               "spikes": 5
             },
             {
-              "body_id": 23854,
-              "relative": 0.8333333333333334,
+              "body_id": 911784,
+              "relative": 0.625,
               "spikes": 5
             }
           ],
-          "total_spikes": 2537
+          "total_spikes": 625
         },
         "hp": 400,
         "speed_x": 0,
@@ -281,85 +98,268 @@
         "action": "BACKWARD",
         "brain": {
           "group_spike_counts": {
-            "A": 17,
-            "B": 30,
-            "BACKWARD": 30,
-            "C": 29,
-            "DOWN": 24,
-            "FORWARD": 18,
-            "UP": 24
+            "A": 3,
+            "B": 7,
+            "BACKWARD": 9,
+            "C": 2,
+            "DOWN": 5,
+            "FORWARD": 1,
+            "UP": 0
           },
           "membrane_summary": {
-            "g_max_mV": 433.47174726879666,
-            "g_mean_mV": -0.34441193508093226,
-            "g_min_mV": -466.0885768223023,
-            "v_max_mV": 16.75,
-            "v_mean_mV": -52.32410780067572,
-            "v_min_mV": -234.41217536660187
+            "g_max_mV": 202.34503787975046,
+            "g_mean_mV": 0.11513183286928814,
+            "g_min_mV": -310.47599501549297,
+            "v_max_mV": -45.012139066960884,
+            "v_mean_mV": -51.989817633165735,
+            "v_min_mV": -110.34787662198673
           },
           "top_bodies": [
             {
-              "body_id": 807664,
+              "body_id": 906499,
               "relative": 1.0,
-              "spikes": 9
+              "spikes": 8
             },
             {
-              "body_id": 520002,
-              "relative": 0.7777777777777778,
+              "body_id": 833614,
+              "relative": 0.75,
+              "spikes": 6
+            },
+            {
+              "body_id": 818827,
+              "relative": 0.75,
+              "spikes": 6
+            },
+            {
+              "body_id": 906312,
+              "relative": 0.75,
+              "spikes": 6
+            },
+            {
+              "body_id": 392758844,
+              "relative": 0.75,
+              "spikes": 6
+            },
+            {
+              "body_id": 811335,
+              "relative": 0.75,
+              "spikes": 6
+            },
+            {
+              "body_id": 815917,
+              "relative": 0.75,
+              "spikes": 6
+            },
+            {
+              "body_id": 928415,
+              "relative": 0.75,
+              "spikes": 6
+            },
+            {
+              "body_id": 101968,
+              "relative": 0.625,
+              "spikes": 5
+            },
+            {
+              "body_id": 815217,
+              "relative": 0.625,
+              "spikes": 5
+            },
+            {
+              "body_id": 827154,
+              "relative": 0.625,
+              "spikes": 5
+            },
+            {
+              "body_id": 490080,
+              "relative": 0.625,
+              "spikes": 5
+            }
+          ],
+          "total_spikes": 679
+        },
+        "hp": 400,
+        "speed_x": 0,
+        "speed_y": 0,
+        "x": 720,
+        "y": 537
+      }
+    },
+    {
+      "frame": 61,
+      "p1": {
+        "action": "FORWARD",
+        "brain": {
+          "group_spike_counts": {
+            "A": 17,
+            "B": 31,
+            "BACKWARD": 33,
+            "C": 31,
+            "DOWN": 31,
+            "FORWARD": 34,
+            "UP": 29
+          },
+          "membrane_summary": {
+            "g_max_mV": 407.2623134667389,
+            "g_mean_mV": -0.8583423607045874,
+            "g_min_mV": -584.390285083676,
+            "v_max_mV": 16.75,
+            "v_mean_mV": -52.456240715896236,
+            "v_min_mV": -279.0414723598106
+          },
+          "top_bodies": [
+            {
+              "body_id": 11501,
+              "relative": 1.0,
               "spikes": 7
             },
             {
-              "body_id": 11478,
-              "relative": 0.7777777777777778,
+              "body_id": 530777,
+              "relative": 1.0,
               "spikes": 7
             },
             {
               "body_id": 11744,
-              "relative": 0.7777777777777778,
+              "relative": 1.0,
               "spikes": 7
             },
             {
-              "body_id": 11736,
-              "relative": 0.7777777777777778,
+              "body_id": 10140,
+              "relative": 1.0,
               "spikes": 7
             },
             {
-              "body_id": 11244,
-              "relative": 0.7777777777777778,
+              "body_id": 10463,
+              "relative": 1.0,
               "spikes": 7
+            },
+            {
+              "body_id": 809089,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11289,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 13621,
+              "relative": 0.8571428571428571,
+              "spikes": 6
+            },
+            {
+              "body_id": 520787,
+              "relative": 0.8571428571428571,
+              "spikes": 6
+            },
+            {
+              "body_id": 192978,
+              "relative": 0.8571428571428571,
+              "spikes": 6
             },
             {
               "body_id": 11620,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11281,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11379,
-              "relative": 0.6666666666666666,
+              "relative": 0.8571428571428571,
               "spikes": 6
             },
             {
-              "body_id": 18016,
-              "relative": 0.6666666666666666,
-              "spikes": 6
-            },
-            {
-              "body_id": 10456,
-              "relative": 0.6666666666666666,
-              "spikes": 6
-            },
-            {
-              "body_id": 11914,
-              "relative": 0.6666666666666666,
+              "body_id": 524238,
+              "relative": 0.8571428571428571,
               "spikes": 6
             }
           ],
-          "total_spikes": 4186
+          "total_spikes": 5505
+        },
+        "hp": 400,
+        "speed_x": 4,
+        "speed_y": 0,
+        "x": 470,
+        "y": 537
+      },
+      "p2": {
+        "action": "DOWN",
+        "brain": {
+          "group_spike_counts": {
+            "A": 30,
+            "B": 34,
+            "BACKWARD": 38,
+            "C": 39,
+            "DOWN": 44,
+            "FORWARD": 33,
+            "UP": 42
+          },
+          "membrane_summary": {
+            "g_max_mV": 346.28481527759607,
+            "g_mean_mV": -1.1478143574405921,
+            "g_min_mV": -666.4507257569513,
+            "v_max_mV": 16.75,
+            "v_mean_mV": -52.52254222632331,
+            "v_min_mV": -263.6085541624946
+          },
+          "top_bodies": [
+            {
+              "body_id": 809839,
+              "relative": 1.0,
+              "spikes": 8
+            },
+            {
+              "body_id": 1155010907,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 520002,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 10140,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 11744,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 10473,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 11478,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 11501,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 11289,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 10929,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 520916,
+              "relative": 0.75,
+              "spikes": 6
+            },
+            {
+              "body_id": 10423,
+              "relative": 0.75,
+              "spikes": 6
+            }
+          ],
+          "total_spikes": 5439
         },
         "hp": 400,
         "speed_x": 0,
@@ -371,414 +371,148 @@
     {
       "frame": 121,
       "p1": {
-        "action": "FORWARD",
+        "action": "BACKWARD",
         "brain": {
           "group_spike_counts": {
-            "A": 34,
-            "B": 38,
-            "BACKWARD": 38,
-            "C": 33,
-            "DOWN": 38,
-            "FORWARD": 40,
-            "UP": 19
+            "A": 37,
+            "B": 41,
+            "BACKWARD": 51,
+            "C": 30,
+            "DOWN": 34,
+            "FORWARD": 35,
+            "UP": 21
           },
           "membrane_summary": {
-            "g_max_mV": 506.1517021524954,
-            "g_mean_mV": -0.9510129926999407,
-            "g_min_mV": -571.4493377609313,
+            "g_max_mV": 394.4769995594296,
+            "g_mean_mV": -0.7791527478749478,
+            "g_min_mV": -519.5597273900962,
             "v_max_mV": 16.75,
-            "v_mean_mV": -52.70408718504314,
-            "v_min_mV": -388.08409260585387
+            "v_mean_mV": -53.00250034620264,
+            "v_min_mV": -452.1857501566333
           },
           "top_bodies": [
             {
-              "body_id": 1155010907,
+              "body_id": 821230,
               "relative": 1.0,
+              "spikes": 11
+            },
+            {
+              "body_id": 11783,
+              "relative": 0.6363636363636364,
               "spikes": 7
             },
             {
-              "body_id": 12338,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11262,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11289,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 555318,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 10140,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 10169,
-              "relative": 1.0,
+              "body_id": 10905,
+              "relative": 0.6363636363636364,
               "spikes": 7
             },
             {
               "body_id": 11501,
-              "relative": 1.0,
+              "relative": 0.6363636363636364,
               "spikes": 7
             },
             {
-              "body_id": 12111,
-              "relative": 1.0,
+              "body_id": 814533,
+              "relative": 0.6363636363636364,
               "spikes": 7
             },
             {
-              "body_id": 11099,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11991,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11922,
-              "relative": 1.0,
-              "spikes": 7
-            }
-          ],
-          "total_spikes": 7955
-        },
-        "hp": 400,
-        "speed_x": 0,
-        "speed_y": 0,
-        "x": 240,
-        "y": 537
-      },
-      "p2": {
-        "action": "FORWARD",
-        "brain": {
-          "group_spike_counts": {
-            "A": 49,
-            "B": 47,
-            "BACKWARD": 56,
-            "C": 40,
-            "DOWN": 49,
-            "FORWARD": 58,
-            "UP": 37
-          },
-          "membrane_summary": {
-            "g_max_mV": 496.08375412064885,
-            "g_mean_mV": -1.120408621743405,
-            "g_min_mV": -530.4490903563429,
-            "v_max_mV": 16.75,
-            "v_mean_mV": -52.9529090543915,
-            "v_min_mV": -436.88480793454374
-          },
-          "top_bodies": [
-            {
-              "body_id": 123650,
-              "relative": 1.0,
-              "spikes": 10
-            },
-            {
-              "body_id": 911856,
-              "relative": 0.8,
-              "spikes": 8
-            },
-            {
-              "body_id": 11922,
-              "relative": 0.7,
+              "body_id": 11620,
+              "relative": 0.6363636363636364,
               "spikes": 7
             },
             {
               "body_id": 11725,
-              "relative": 0.7,
+              "relative": 0.6363636363636364,
               "spikes": 7
             },
             {
-              "body_id": 10942,
-              "relative": 0.7,
+              "body_id": 11736,
+              "relative": 0.6363636363636364,
               "spikes": 7
             },
             {
-              "body_id": 10929,
-              "relative": 0.7,
+              "body_id": 10140,
+              "relative": 0.6363636363636364,
               "spikes": 7
             },
             {
-              "body_id": 11783,
-              "relative": 0.7,
+              "body_id": 11828,
+              "relative": 0.6363636363636364,
               "spikes": 7
             },
             {
-              "body_id": 158307,
-              "relative": 0.7,
-              "spikes": 7
-            },
-            {
-              "body_id": 11870,
-              "relative": 0.7,
-              "spikes": 7
-            },
-            {
-              "body_id": 23477,
-              "relative": 0.7,
-              "spikes": 7
-            },
-            {
-              "body_id": 10977,
-              "relative": 0.7,
-              "spikes": 7
-            },
-            {
-              "body_id": 23401,
-              "relative": 0.7,
-              "spikes": 7
-            }
-          ],
-          "total_spikes": 8887
-        },
-        "hp": 400,
-        "speed_x": 0,
-        "speed_y": 0,
-        "x": 720,
-        "y": 537
-      }
-    },
-    {
-      "frame": 181,
-      "p1": {
-        "action": "B",
-        "brain": {
-          "group_spike_counts": {
-            "A": 35,
-            "B": 51,
-            "BACKWARD": 46,
-            "C": 39,
-            "DOWN": 39,
-            "FORWARD": 30,
-            "UP": 26
-          },
-          "membrane_summary": {
-            "g_max_mV": 418.7537371280192,
-            "g_mean_mV": -1.435131040686739,
-            "g_min_mV": -703.7046788536903,
-            "v_max_mV": 16.253090335488857,
-            "v_mean_mV": -53.3752402467319,
-            "v_min_mV": -513.3786332128622
-          },
-          "top_bodies": [
-            {
-              "body_id": 10929,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 10942,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11837,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 10905,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 10397,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11975,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11620,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11400,
-              "relative": 1.0,
+              "body_id": 532655,
+              "relative": 0.6363636363636364,
               "spikes": 7
             },
             {
               "body_id": 521935,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 520002,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 842254,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 532655,
-              "relative": 1.0,
+              "relative": 0.6363636363636364,
               "spikes": 7
             }
           ],
-          "total_spikes": 8846
+          "total_spikes": 8653
         },
         "hp": 400,
         "speed_x": 4,
         "speed_y": 0,
-        "x": 454,
+        "x": 760,
         "y": 537
       },
       "p2": {
-        "action": "B",
+        "action": "BACKWARD",
         "brain": {
           "group_spike_counts": {
             "A": 44,
-            "B": 57,
-            "BACKWARD": 46,
-            "C": 43,
-            "DOWN": 49,
-            "FORWARD": 42,
-            "UP": 29
+            "B": 41,
+            "BACKWARD": 44,
+            "C": 31,
+            "DOWN": 36,
+            "FORWARD": 39,
+            "UP": 27
           },
           "membrane_summary": {
-            "g_max_mV": 293.65122839690054,
-            "g_mean_mV": -1.3909127759195148,
-            "g_min_mV": -686.0397319900605,
+            "g_max_mV": 343.07713527771784,
+            "g_mean_mV": -1.3532047867031085,
+            "g_min_mV": -769.735851614484,
             "v_max_mV": 16.75,
-            "v_mean_mV": -53.48185753262221,
-            "v_min_mV": -501.53460247420645
+            "v_mean_mV": -53.07711319075143,
+            "v_min_mV": -427.94537627712924
           },
           "top_bodies": [
             {
-              "body_id": 532655,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11281,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11992,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 10977,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 529429,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11828,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11744,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 10905,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11736,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11620,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 520787,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 520002,
-              "relative": 1.0,
-              "spikes": 7
-            }
-          ],
-          "total_spikes": 9520
-        },
-        "hp": 400,
-        "speed_x": -4,
-        "speed_y": 0,
-        "x": 506,
-        "y": 537
-      }
-    },
-    {
-      "frame": 241,
-      "p1": {
-        "action": "B",
-        "brain": {
-          "group_spike_counts": {
-            "A": 39,
-            "B": 47,
-            "BACKWARD": 38,
-            "C": 39,
-            "DOWN": 33,
-            "FORWARD": 35,
-            "UP": 25
-          },
-          "membrane_summary": {
-            "g_max_mV": 341.19942645976363,
-            "g_mean_mV": -1.4145047826961892,
-            "g_min_mV": -610.3425892433829,
-            "v_max_mV": 16.75,
-            "v_mean_mV": -53.57017561367165,
-            "v_min_mV": -535.4695907806024
-          },
-          "top_bodies": [
-            {
-              "body_id": 10977,
+              "body_id": 521399,
               "relative": 1.0,
               "spikes": 8
             },
             {
-              "body_id": 11828,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 11991,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 11736,
+              "body_id": 10942,
               "relative": 0.875,
               "spikes": 7
             },
             {
               "body_id": 10140,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 10540,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 11870,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 11736,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 530777,
               "relative": 0.875,
               "spikes": 7
             },
@@ -788,17 +522,368 @@
               "spikes": 7
             },
             {
-              "body_id": 12111,
+              "body_id": 11620,
               "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 11281,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 814526,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 11975,
+              "relative": 0.875,
+              "spikes": 7
+            }
+          ],
+          "total_spikes": 8449
+        },
+        "hp": 400,
+        "speed_x": 0,
+        "speed_y": 0,
+        "x": 814,
+        "y": 557
+      }
+    },
+    {
+      "frame": 181,
+      "p1": {
+        "action": "BACKWARD",
+        "brain": {
+          "group_spike_counts": {
+            "A": 26,
+            "B": 34,
+            "BACKWARD": 40,
+            "C": 33,
+            "DOWN": 23,
+            "FORWARD": 30,
+            "UP": 23
+          },
+          "membrane_summary": {
+            "g_max_mV": 412.7341377480104,
+            "g_mean_mV": -1.4157419921642371,
+            "g_min_mV": -344.32860558477444,
+            "v_max_mV": -45.00071293623061,
+            "v_mean_mV": -53.46938495442716,
+            "v_min_mV": -518.0546919149642
+          },
+          "top_bodies": [
+            {
+              "body_id": 520002,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11744,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 10632,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11478,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 113047,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11870,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 530777,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11400,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11975,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 520787,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 12111,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 10463,
+              "relative": 1.0,
+              "spikes": 7
+            }
+          ],
+          "total_spikes": 9093
+        },
+        "hp": 400,
+        "speed_x": 0,
+        "speed_y": 0,
+        "x": 832,
+        "y": 537
+      },
+      "p2": {
+        "action": "B",
+        "brain": {
+          "group_spike_counts": {
+            "A": 32,
+            "B": 41,
+            "BACKWARD": 32,
+            "C": 35,
+            "DOWN": 32,
+            "FORWARD": 29,
+            "UP": 22
+          },
+          "membrane_summary": {
+            "g_max_mV": 625.8909811024562,
+            "g_mean_mV": -1.4329726777335945,
+            "g_min_mV": -456.72355097414305,
+            "v_max_mV": 16.75,
+            "v_mean_mV": -53.500512272802005,
+            "v_min_mV": -558.0981586548052
+          },
+          "top_bodies": [
+            {
+              "body_id": 523591,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 10463,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 10632,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11922,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 10140,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 23401,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11292,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11828,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11991,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11992,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11342,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11783,
+              "relative": 1.0,
+              "spikes": 7
+            }
+          ],
+          "total_spikes": 8808
+        },
+        "hp": 400,
+        "speed_x": 0,
+        "speed_y": 0,
+        "x": 883,
+        "y": 537
+      }
+    },
+    {
+      "frame": 241,
+      "p1": {
+        "action": "BACKWARD",
+        "brain": {
+          "group_spike_counts": {
+            "A": 24,
+            "B": 35,
+            "BACKWARD": 43,
+            "C": 32,
+            "DOWN": 23,
+            "FORWARD": 30,
+            "UP": 19
+          },
+          "membrane_summary": {
+            "g_max_mV": 364.9517514617486,
+            "g_mean_mV": -1.4505855624715864,
+            "g_min_mV": -527.3271296143649,
+            "v_max_mV": 16.75,
+            "v_mean_mV": -53.58934870196037,
+            "v_min_mV": -537.6803038371916
+          },
+          "top_bodies": [
+            {
+              "body_id": 23401,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11744,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 10473,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11725,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 157828,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11620,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 12338,
+              "relative": 1.0,
               "spikes": 7
             },
             {
               "body_id": 10929,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 10140,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11244,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 10942,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11783,
+              "relative": 1.0,
+              "spikes": 7
+            }
+          ],
+          "total_spikes": 8794
+        },
+        "hp": 400,
+        "speed_x": 0,
+        "speed_y": 0,
+        "x": 829,
+        "y": 537
+      },
+      "p2": {
+        "action": "B",
+        "brain": {
+          "group_spike_counts": {
+            "A": 38,
+            "B": 47,
+            "BACKWARD": 36,
+            "C": 40,
+            "DOWN": 37,
+            "FORWARD": 29,
+            "UP": 20
+          },
+          "membrane_summary": {
+            "g_max_mV": 382.8522242869727,
+            "g_mean_mV": -1.196613183702422,
+            "g_min_mV": -527.6667208538872,
+            "v_max_mV": 16.75,
+            "v_mean_mV": -53.5978719035649,
+            "v_min_mV": -560.3050717767863
+          },
+          "top_bodies": [
+            {
+              "body_id": 821230,
+              "relative": 1.0,
+              "spikes": 8
+            },
+            {
+              "body_id": 11099,
               "relative": 0.875,
               "spikes": 7
             },
             {
-              "body_id": 11262,
+              "body_id": 10650,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 529429,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 11620,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 11736,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 11744,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 12354,
               "relative": 0.875,
               "spikes": 7
             },
@@ -808,112 +893,27 @@
               "spikes": 7
             },
             {
-              "body_id": 11783,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 10942,
-              "relative": 0.875,
-              "spikes": 7
-            }
-          ],
-          "total_spikes": 8462
-        },
-        "hp": 390,
-        "speed_x": 0,
-        "speed_y": 0,
-        "x": 389,
-        "y": 537
-      },
-      "p2": {
-        "action": "B",
-        "brain": {
-          "group_spike_counts": {
-            "A": 39,
-            "B": 48,
-            "BACKWARD": 44,
-            "C": 43,
-            "DOWN": 37,
-            "FORWARD": 35,
-            "UP": 33
-          },
-          "membrane_summary": {
-            "g_max_mV": 352.4518458941503,
-            "g_mean_mV": -1.4631628473801042,
-            "g_min_mV": -472.6276774130591,
-            "v_max_mV": -45.00056923046982,
-            "v_mean_mV": -53.65882305865828,
-            "v_min_mV": -533.8644808195793
-          },
-          "top_bodies": [
-            {
-              "body_id": 521399,
-              "relative": 1.0,
-              "spikes": 9
-            },
-            {
-              "body_id": 817043,
-              "relative": 0.8888888888888888,
-              "spikes": 8
-            },
-            {
-              "body_id": 11523,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 10942,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 814863,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11289,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11725,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 524238,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 10540,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11400,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
               "body_id": 12111,
-              "relative": 0.7777777777777778,
+              "relative": 0.875,
               "spikes": 7
             },
             {
-              "body_id": 10632,
-              "relative": 0.7777777777777778,
+              "body_id": 11993,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 11975,
+              "relative": 0.875,
               "spikes": 7
             }
           ],
-          "total_spikes": 9026
+          "total_spikes": 8539
         },
         "hp": 400,
         "speed_x": 0,
         "speed_y": 0,
-        "x": 506,
+        "x": 883,
         "y": 537
       }
     },
@@ -923,436 +923,25 @@
         "action": "B",
         "brain": {
           "group_spike_counts": {
-            "A": 39,
-            "B": 51,
-            "BACKWARD": 35,
-            "C": 44,
-            "DOWN": 35,
-            "FORWARD": 26,
-            "UP": 26
-          },
-          "membrane_summary": {
-            "g_max_mV": 531.1859559069637,
-            "g_mean_mV": -1.6341649974364763,
-            "g_min_mV": -562.1116691368608,
-            "v_max_mV": 16.75,
-            "v_mean_mV": -53.7471591201169,
-            "v_min_mV": -574.2994503922099
-          },
-          "top_bodies": [
-            {
-              "body_id": 825524,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 10977,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 530777,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11292,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11289,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11922,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11379,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 532655,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 520787,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 809839,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 10463,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11501,
-              "relative": 1.0,
-              "spikes": 7
-            }
-          ],
-          "total_spikes": 8867
-        },
-        "hp": 390,
-        "speed_x": 0,
-        "speed_y": 0,
-        "x": 389,
-        "y": 537
-      },
-      "p2": {
-        "action": "B",
-        "brain": {
-          "group_spike_counts": {
-            "A": 26,
+            "A": 23,
             "B": 45,
             "BACKWARD": 35,
             "C": 34,
-            "DOWN": 40,
-            "FORWARD": 32,
-            "UP": 23
-          },
-          "membrane_summary": {
-            "g_max_mV": 530.297887815524,
-            "g_mean_mV": -1.3474176922764969,
-            "g_min_mV": -552.4876841028943,
-            "v_max_mV": 16.75,
-            "v_mean_mV": -53.74855052120923,
-            "v_min_mV": -552.8682026235208
-          },
-          "top_bodies": [
-            {
-              "body_id": 811335,
-              "relative": 1.0,
-              "spikes": 8
-            },
-            {
-              "body_id": 101968,
-              "relative": 1.0,
-              "spikes": 8
-            },
-            {
-              "body_id": 10140,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 555318,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 11620,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 12338,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 11991,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 10977,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 11501,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 11478,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 521935,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 11744,
-              "relative": 0.875,
-              "spikes": 7
-            }
-          ],
-          "total_spikes": 8754
-        },
-        "hp": 400,
-        "speed_x": 0,
-        "speed_y": 0,
-        "x": 506,
-        "y": 537
-      }
-    },
-    {
-      "frame": 361,
-      "p1": {
-        "action": "B",
-        "brain": {
-          "group_spike_counts": {
-            "A": 37,
-            "B": 49,
-            "BACKWARD": 36,
-            "C": 44,
-            "DOWN": 40,
-            "FORWARD": 34,
-            "UP": 26
-          },
-          "membrane_summary": {
-            "g_max_mV": 265.53691098913106,
-            "g_mean_mV": -1.446074232288313,
-            "g_min_mV": -656.0510198064384,
-            "v_max_mV": 16.75,
-            "v_mean_mV": -53.7924474999816,
-            "v_min_mV": -572.3092050225973
-          },
-          "top_bodies": [
-            {
-              "body_id": 822336,
-              "relative": 1.0,
-              "spikes": 9
-            },
-            {
-              "body_id": 293411,
-              "relative": 0.8888888888888888,
-              "spikes": 8
-            },
-            {
-              "body_id": 906334,
-              "relative": 0.8888888888888888,
-              "spikes": 8
-            },
-            {
-              "body_id": 529429,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11736,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11870,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 23477,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11828,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 23401,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11783,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11744,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11725,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            }
-          ],
-          "total_spikes": 8787
-        },
-        "hp": 390,
-        "speed_x": 0,
-        "speed_y": 0,
-        "x": 389,
-        "y": 537
-      },
-      "p2": {
-        "action": "B",
-        "brain": {
-          "group_spike_counts": {
-            "A": 37,
-            "B": 58,
-            "BACKWARD": 34,
-            "C": 37,
-            "DOWN": 37,
-            "FORWARD": 28,
-            "UP": 23
-          },
-          "membrane_summary": {
-            "g_max_mV": 588.7750000000001,
-            "g_mean_mV": -1.47949525536538,
-            "g_min_mV": -612.8166232901764,
-            "v_max_mV": 16.75,
-            "v_mean_mV": -53.80246379207081,
-            "v_min_mV": -532.9202939267326
-          },
-          "top_bodies": [
-            {
-              "body_id": 842254,
-              "relative": 1.0,
-              "spikes": 8
-            },
-            {
-              "body_id": 520002,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 11870,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 11828,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 530777,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 11736,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 11725,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 529429,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 11531,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 11292,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 11523,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 10905,
-              "relative": 0.875,
-              "spikes": 7
-            }
-          ],
-          "total_spikes": 8940
-        },
-        "hp": 400,
-        "speed_x": 0,
-        "speed_y": 0,
-        "x": 506,
-        "y": 537
-      }
-    },
-    {
-      "frame": 421,
-      "p1": {
-        "action": "B",
-        "brain": {
-          "group_spike_counts": {
-            "A": 36,
-            "B": 51,
-            "BACKWARD": 31,
-            "C": 33,
-            "DOWN": 37,
+            "DOWN": 35,
             "FORWARD": 30,
-            "UP": 21
+            "UP": 29
           },
           "membrane_summary": {
-            "g_max_mV": 357.28425445361165,
-            "g_mean_mV": -0.8699479925326756,
-            "g_min_mV": -522.715313821576,
+            "g_max_mV": 387.81417256447173,
+            "g_mean_mV": -1.3992828937536124,
+            "g_min_mV": -557.2966710704679,
             "v_max_mV": 16.75,
-            "v_mean_mV": -53.7802727030934,
-            "v_min_mV": -580.7773880595656
+            "v_mean_mV": -53.71447661257727,
+            "v_min_mV": -554.1212912950831
           },
           "top_bodies": [
             {
-              "body_id": 10140,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 524238,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 10977,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
               "body_id": 10905,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11501,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 10540,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 520787,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 20620,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 523591,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11603,
               "relative": 1.0,
               "spikes": 7
             },
@@ -1362,150 +951,12 @@
               "spikes": 7
             },
             {
-              "body_id": 11993,
+              "body_id": 10540,
               "relative": 1.0,
-              "spikes": 7
-            }
-          ],
-          "total_spikes": 8868
-        },
-        "hp": 390,
-        "speed_x": 0,
-        "speed_y": 0,
-        "x": 389,
-        "y": 537
-      },
-      "p2": {
-        "action": "B",
-        "brain": {
-          "group_spike_counts": {
-            "A": 37,
-            "B": 54,
-            "BACKWARD": 48,
-            "C": 37,
-            "DOWN": 41,
-            "FORWARD": 35,
-            "UP": 22
-          },
-          "membrane_summary": {
-            "g_max_mV": 312.0660537235651,
-            "g_mean_mV": -1.4642315645476913,
-            "g_min_mV": -453.355203881938,
-            "v_max_mV": 16.75,
-            "v_mean_mV": -53.81456563895242,
-            "v_min_mV": -534.7589325334017
-          },
-          "top_bodies": [
-            {
-              "body_id": 816249816,
-              "relative": 1.0,
-              "spikes": 9
-            },
-            {
-              "body_id": 11922,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 12111,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 10169,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11281,
-              "relative": 0.7777777777777778,
               "spikes": 7
             },
             {
               "body_id": 521935,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11501,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11244,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11620,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11744,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11099,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            },
-            {
-              "body_id": 11783,
-              "relative": 0.7777777777777778,
-              "spikes": 7
-            }
-          ],
-          "total_spikes": 9021
-        },
-        "hp": 400,
-        "speed_x": 0,
-        "speed_y": 0,
-        "x": 506,
-        "y": 537
-      }
-    },
-    {
-      "frame": 481,
-      "p1": {
-        "action": "B",
-        "brain": {
-          "group_spike_counts": {
-            "A": 37,
-            "B": 53,
-            "BACKWARD": 39,
-            "C": 43,
-            "DOWN": 43,
-            "FORWARD": 32,
-            "UP": 27
-          },
-          "membrane_summary": {
-            "g_max_mV": 393.9644238840746,
-            "g_mean_mV": -1.0677209041201843,
-            "g_min_mV": -507.31279355590095,
-            "v_max_mV": 16.75,
-            "v_mean_mV": -53.72288724867923,
-            "v_min_mV": -580.9263445919906
-          },
-          "top_bodies": [
-            {
-              "body_id": 10397,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11744,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 10632,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11281,
               "relative": 1.0,
               "spikes": 7
             },
@@ -1515,27 +966,22 @@
               "spikes": 7
             },
             {
-              "body_id": 11400,
+              "body_id": 928415,
               "relative": 1.0,
               "spikes": 7
             },
             {
-              "body_id": 11783,
+              "body_id": 11292,
               "relative": 1.0,
               "spikes": 7
             },
             {
-              "body_id": 11975,
+              "body_id": 11736,
               "relative": 1.0,
               "spikes": 7
             },
             {
-              "body_id": 11478,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 10540,
+              "body_id": 11281,
               "relative": 1.0,
               "spikes": 7
             },
@@ -1545,92 +991,7 @@
               "spikes": 7
             },
             {
-              "body_id": 11620,
-              "relative": 1.0,
-              "spikes": 7
-            }
-          ],
-          "total_spikes": 8728
-        },
-        "hp": 390,
-        "speed_x": 0,
-        "speed_y": 0,
-        "x": 389,
-        "y": 537
-      },
-      "p2": {
-        "action": "B",
-        "brain": {
-          "group_spike_counts": {
-            "A": 36,
-            "B": 50,
-            "BACKWARD": 43,
-            "C": 43,
-            "DOWN": 42,
-            "FORWARD": 29,
-            "UP": 27
-          },
-          "membrane_summary": {
-            "g_max_mV": 302.0111322673195,
-            "g_mean_mV": -1.6464780465050417,
-            "g_min_mV": -716.7606189201017,
-            "v_max_mV": 14.681200920988491,
-            "v_mean_mV": -53.874457533735175,
-            "v_min_mV": -544.8097345804515
-          },
-          "top_bodies": [
-            {
-              "body_id": 11992,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11478,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 12354,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11993,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 10905,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11991,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 10540,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11914,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 10977,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 10463,
-              "relative": 1.0,
-              "spikes": 7
-            },
-            {
-              "body_id": 11837,
+              "body_id": 524238,
               "relative": 1.0,
               "spikes": 7
             },
@@ -1640,132 +1001,69 @@
               "spikes": 7
             }
           ],
-          "total_spikes": 9045
+          "total_spikes": 8663
         },
         "hp": 400,
         "speed_x": 0,
         "speed_y": 0,
-        "x": 506,
+        "x": 829,
         "y": 537
-      }
-    },
-    {
-      "frame": 541,
-      "p1": {
-        "action": "B",
+      },
+      "p2": {
+        "action": "DOWN",
         "brain": {
           "group_spike_counts": {
-            "A": 42,
-            "B": 58,
+            "A": 36,
+            "B": 44,
             "BACKWARD": 39,
-            "C": 43,
-            "DOWN": 43,
-            "FORWARD": 33,
-            "UP": 23
+            "C": 37,
+            "DOWN": 44,
+            "FORWARD": 32,
+            "UP": 27
           },
           "membrane_summary": {
-            "g_max_mV": 476.97816459586295,
-            "g_mean_mV": -1.5718457078403205,
-            "g_min_mV": -541.6881761115984,
-            "v_max_mV": -45.004040105435585,
-            "v_mean_mV": -53.84063626030447,
-            "v_min_mV": -559.6818657758189
+            "g_max_mV": 526.4204180011534,
+            "g_mean_mV": -1.1867496893907692,
+            "g_min_mV": -459.84626634687726,
+            "v_max_mV": 16.084140476545024,
+            "v_mean_mV": -53.61593399602165,
+            "v_min_mV": -623.8418162685207
           },
           "top_bodies": [
             {
-              "body_id": 36812,
+              "body_id": 822336,
               "relative": 1.0,
-              "spikes": 10
+              "spikes": 8
             },
             {
-              "body_id": 242782,
-              "relative": 0.7,
+              "body_id": 520787,
+              "relative": 0.875,
               "spikes": 7
             },
             {
-              "body_id": 11379,
-              "relative": 0.7,
-              "spikes": 7
-            },
-            {
-              "body_id": 12338,
-              "relative": 0.7,
-              "spikes": 7
-            },
-            {
-              "body_id": 11531,
-              "relative": 0.7,
-              "spikes": 7
-            },
-            {
-              "body_id": 11725,
-              "relative": 0.7,
-              "spikes": 7
-            },
-            {
-              "body_id": 10140,
-              "relative": 0.7,
-              "spikes": 7
-            },
-            {
-              "body_id": 12111,
-              "relative": 0.7,
-              "spikes": 7
-            },
-            {
-              "body_id": 11736,
-              "relative": 0.7,
-              "spikes": 7
-            },
-            {
-              "body_id": 10905,
-              "relative": 0.7,
+              "body_id": 10632,
+              "relative": 0.875,
               "spikes": 7
             },
             {
               "body_id": 10977,
-              "relative": 0.7,
+              "relative": 0.875,
               "spikes": 7
             },
             {
-              "body_id": 11991,
-              "relative": 0.7,
+              "body_id": 10942,
+              "relative": 0.875,
               "spikes": 7
-            }
-          ],
-          "total_spikes": 8961
-        },
-        "hp": 390,
-        "speed_x": 0,
-        "speed_y": 0,
-        "x": 389,
-        "y": 537
-      },
-      "p2": {
-        "action": "B",
-        "brain": {
-          "group_spike_counts": {
-            "A": 39,
-            "B": 45,
-            "BACKWARD": 37,
-            "C": 40,
-            "DOWN": 34,
-            "FORWARD": 38,
-            "UP": 25
-          },
-          "membrane_summary": {
-            "g_max_mV": 399.9941278492534,
-            "g_mean_mV": -1.3575341945052664,
-            "g_min_mV": -445.9231806728602,
-            "v_max_mV": 16.75,
-            "v_mean_mV": -53.77501867099458,
-            "v_min_mV": -566.491508944243
-          },
-          "top_bodies": [
+            },
             {
-              "body_id": 252274,
-              "relative": 1.0,
-              "spikes": 8
+              "body_id": 11828,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 10929,
+              "relative": 0.875,
+              "spikes": 7
             },
             {
               "body_id": 524238,
@@ -1773,12 +1071,17 @@
               "spikes": 7
             },
             {
-              "body_id": 10140,
+              "body_id": 11783,
               "relative": 0.875,
               "spikes": 7
             },
             {
-              "body_id": 12111,
+              "body_id": 10305,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 10140,
               "relative": 0.875,
               "spikes": 7
             },
@@ -1786,14 +1089,67 @@
               "body_id": 11922,
               "relative": 0.875,
               "spikes": 7
+            }
+          ],
+          "total_spikes": 8616
+        },
+        "hp": 400,
+        "speed_x": 0,
+        "speed_y": 0,
+        "x": 883,
+        "y": 537
+      }
+    },
+    {
+      "frame": 361,
+      "p1": {
+        "action": "B",
+        "brain": {
+          "group_spike_counts": {
+            "A": 22,
+            "B": 41,
+            "BACKWARD": 35,
+            "C": 40,
+            "DOWN": 30,
+            "FORWARD": 21,
+            "UP": 26
+          },
+          "membrane_summary": {
+            "g_max_mV": 477.2811686848773,
+            "g_mean_mV": -1.0856200790009876,
+            "g_min_mV": -493.1575366684965,
+            "v_max_mV": 16.75,
+            "v_mean_mV": -53.740171384351385,
+            "v_min_mV": -554.6820301163203
+          },
+          "top_bodies": [
+            {
+              "body_id": 820120,
+              "relative": 1.0,
+              "spikes": 8
             },
             {
-              "body_id": 532655,
+              "body_id": 814533,
+              "relative": 1.0,
+              "spikes": 8
+            },
+            {
+              "body_id": 11783,
               "relative": 0.875,
               "spikes": 7
             },
             {
-              "body_id": 11531,
+              "body_id": 11744,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 17325,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 11725,
               "relative": 0.875,
               "spikes": 7
             },
@@ -1803,12 +1159,7 @@
               "spikes": 7
             },
             {
-              "body_id": 11725,
-              "relative": 0.875,
-              "spikes": 7
-            },
-            {
-              "body_id": 821230,
+              "body_id": 11531,
               "relative": 0.875,
               "spikes": 7
             },
@@ -1818,39 +1169,688 @@
               "spikes": 7
             },
             {
-              "body_id": 11744,
+              "body_id": 11523,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 11342,
+              "relative": 0.875,
+              "spikes": 7
+            },
+            {
+              "body_id": 11837,
               "relative": 0.875,
               "spikes": 7
             }
           ],
-          "total_spikes": 8685
+          "total_spikes": 8783
         },
         "hp": 400,
         "speed_x": 0,
         "speed_y": 0,
-        "x": 506,
+        "x": 829,
+        "y": 537
+      },
+      "p2": {
+        "action": "B",
+        "brain": {
+          "group_spike_counts": {
+            "A": 40,
+            "B": 54,
+            "BACKWARD": 35,
+            "C": 36,
+            "DOWN": 39,
+            "FORWARD": 29,
+            "UP": 28
+          },
+          "membrane_summary": {
+            "g_max_mV": 318.74646417791587,
+            "g_mean_mV": -1.264922643043618,
+            "g_min_mV": -576.0110535812324,
+            "v_max_mV": 16.75,
+            "v_mean_mV": -53.65229335844343,
+            "v_min_mV": -591.2670287319459
+          },
+          "top_bodies": [
+            {
+              "body_id": 413665,
+              "relative": 1.0,
+              "spikes": 10
+            },
+            {
+              "body_id": 10397,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 12338,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 11292,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 11099,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 10540,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 11744,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 17325,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 23477,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 11992,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 520002,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 11501,
+              "relative": 0.7,
+              "spikes": 7
+            }
+          ],
+          "total_spikes": 8623
+        },
+        "hp": 390,
+        "speed_x": 0,
+        "speed_y": 0,
+        "x": 930,
+        "y": 557
+      }
+    },
+    {
+      "frame": 421,
+      "p1": {
+        "action": "BACKWARD",
+        "brain": {
+          "group_spike_counts": {
+            "A": 23,
+            "B": 41,
+            "BACKWARD": 51,
+            "C": 32,
+            "DOWN": 37,
+            "FORWARD": 26,
+            "UP": 31
+          },
+          "membrane_summary": {
+            "g_max_mV": 278.15656396539356,
+            "g_mean_mV": -1.3254021848900397,
+            "g_min_mV": -499.3478313561914,
+            "v_max_mV": -45.00046157664104,
+            "v_mean_mV": -53.71540128986634,
+            "v_min_mV": -555.735574256386
+          },
+          "top_bodies": [
+            {
+              "body_id": 438007,
+              "relative": 1.0,
+              "spikes": 10
+            },
+            {
+              "body_id": 11262,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 11992,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 23477,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 12111,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 11478,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 10463,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 10977,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 11292,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 10905,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 529429,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 521935,
+              "relative": 0.7,
+              "spikes": 7
+            }
+          ],
+          "total_spikes": 8999
+        },
+        "hp": 385,
+        "speed_x": 0,
+        "speed_y": 0,
+        "x": 764,
+        "y": 537
+      },
+      "p2": {
+        "action": "B",
+        "brain": {
+          "group_spike_counts": {
+            "A": 37,
+            "B": 47,
+            "BACKWARD": 35,
+            "C": 38,
+            "DOWN": 41,
+            "FORWARD": 36,
+            "UP": 23
+          },
+          "membrane_summary": {
+            "g_max_mV": 469.386773588966,
+            "g_mean_mV": -1.3697890159590314,
+            "g_min_mV": -448.0077016434812,
+            "v_max_mV": -45.00076730599076,
+            "v_mean_mV": -53.72011832352527,
+            "v_min_mV": -584.689393095076
+          },
+          "top_bodies": [
+            {
+              "body_id": 23854,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 10376,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11736,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 10305,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 12111,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11620,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 10929,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 10942,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 10977,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 527470,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11531,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11523,
+              "relative": 1.0,
+              "spikes": 7
+            }
+          ],
+          "total_spikes": 8718
+        },
+        "hp": 390,
+        "speed_x": 0,
+        "speed_y": 0,
+        "x": 930,
+        "y": 537
+      }
+    },
+    {
+      "frame": 481,
+      "p1": {
+        "action": "BACKWARD",
+        "brain": {
+          "group_spike_counts": {
+            "A": 14,
+            "B": 31,
+            "BACKWARD": 36,
+            "C": 33,
+            "DOWN": 24,
+            "FORWARD": 25,
+            "UP": 22
+          },
+          "membrane_summary": {
+            "g_max_mV": 502.26038116279034,
+            "g_mean_mV": -1.180320319583256,
+            "g_min_mV": -586.1331860766614,
+            "v_max_mV": 16.75,
+            "v_mean_mV": -53.66516622630194,
+            "v_min_mV": -568.1321249278519
+          },
+          "top_bodies": [
+            {
+              "body_id": 818520,
+              "relative": 1.0,
+              "spikes": 10
+            },
+            {
+              "body_id": 10397,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 10540,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 11523,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 11736,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 11828,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 10140,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 11870,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 11400,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 11975,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 11531,
+              "relative": 0.7,
+              "spikes": 7
+            },
+            {
+              "body_id": 11244,
+              "relative": 0.7,
+              "spikes": 7
+            }
+          ],
+          "total_spikes": 8441
+        },
+        "hp": 385,
+        "speed_x": 0,
+        "speed_y": 0,
+        "x": 764,
+        "y": 537
+      },
+      "p2": {
+        "action": "B",
+        "brain": {
+          "group_spike_counts": {
+            "A": 35,
+            "B": 51,
+            "BACKWARD": 44,
+            "C": 41,
+            "DOWN": 42,
+            "FORWARD": 34,
+            "UP": 19
+          },
+          "membrane_summary": {
+            "g_max_mV": 244.6460867902024,
+            "g_mean_mV": -1.8025039811015402,
+            "g_min_mV": -640.2308456946561,
+            "v_max_mV": 16.75,
+            "v_mean_mV": -53.80092327610307,
+            "v_min_mV": -562.8447797198237
+          },
+          "top_bodies": [
+            {
+              "body_id": 11400,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11478,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11289,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11828,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 520002,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11870,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 413665,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11725,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11922,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 529429,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 530777,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 524238,
+              "relative": 1.0,
+              "spikes": 7
+            }
+          ],
+          "total_spikes": 8937
+        },
+        "hp": 390,
+        "speed_x": 0,
+        "speed_y": 0,
+        "x": 930,
+        "y": 537
+      }
+    },
+    {
+      "frame": 541,
+      "p1": {
+        "action": "B",
+        "brain": {
+          "group_spike_counts": {
+            "A": 30,
+            "B": 48,
+            "BACKWARD": 43,
+            "C": 40,
+            "DOWN": 27,
+            "FORWARD": 32,
+            "UP": 26
+          },
+          "membrane_summary": {
+            "g_max_mV": 438.00635496401617,
+            "g_mean_mV": -1.5793968642225846,
+            "g_min_mV": -388.4699360803067,
+            "v_max_mV": -45.00109443931998,
+            "v_mean_mV": -53.745880572177434,
+            "v_min_mV": -546.0864053021288
+          },
+          "top_bodies": [
+            {
+              "body_id": 12338,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11478,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 12111,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 524238,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11922,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11783,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11744,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11725,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11620,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 520002,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11099,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11501,
+              "relative": 1.0,
+              "spikes": 7
+            }
+          ],
+          "total_spikes": 8903
+        },
+        "hp": 385,
+        "speed_x": 0,
+        "speed_y": 0,
+        "x": 764,
+        "y": 537
+      },
+      "p2": {
+        "action": "B",
+        "brain": {
+          "group_spike_counts": {
+            "A": 37,
+            "B": 52,
+            "BACKWARD": 39,
+            "C": 36,
+            "DOWN": 42,
+            "FORWARD": 27,
+            "UP": 25
+          },
+          "membrane_summary": {
+            "g_max_mV": 274.0498364039618,
+            "g_mean_mV": -1.2508851306304622,
+            "g_min_mV": -665.8938248400685,
+            "v_max_mV": 16.75,
+            "v_mean_mV": -53.864445306716846,
+            "v_min_mV": -575.5024937408926
+          },
+          "top_bodies": [
+            {
+              "body_id": 11531,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 12338,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11783,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11736,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 10977,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 520787,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11620,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 23401,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11992,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 10140,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11523,
+              "relative": 1.0,
+              "spikes": 7
+            },
+            {
+              "body_id": 11099,
+              "relative": 1.0,
+              "spikes": 7
+            }
+          ],
+          "total_spikes": 8677
+        },
+        "hp": 390,
+        "speed_x": 0,
+        "speed_y": 0,
+        "x": 930,
         "y": 537
       }
     }
   ],
   "p1": {
-    "character": "LUD",
-    "seed": 262030303
+    "character": "GARNET",
+    "seed": 263010101
   },
   "p2": {
-    "character": "NEZ",
-    "seed": 262040404
+    "character": "LUD",
+    "seed": 263030303
   },
   "result": {
     "p1_reward": -1.0,
     "p2_reward": 1.0,
     "remaining_hps": [
-      390,
-      400
+      385,
+      390
     ],
-    "winner": "NEZ"
+    "winner": "LUD"
   },
-  "round_ordinal": 8,
-  "run_id": "baseline-r262-lud-nez-LUD-NEZ",
+  "round_ordinal": 3,
+  "run_id": "baseline-r263-garnet-lud-GARNET-LUD",
   "schema_version": 2
 }
