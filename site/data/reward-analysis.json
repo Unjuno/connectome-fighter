@@ -4,54 +4,54 @@
       "decision_reward": {
         "max_abs": 1.0,
         "mean": 0.0,
-        "mean_abs": 0.0020833333333333333,
+        "mean_abs": 0.004166666666666667,
         "n": 960,
-        "negative": 1,
-        "nonzero": 2,
-        "nonzero_rate": 0.0020833333333333333,
+        "negative": 2,
+        "nonzero": 4,
+        "nonzero_rate": 0.004166666666666667,
         "p95_abs": 0.0,
-        "positive": 1,
-        "std": 0.04564354645876384
+        "positive": 2,
+        "std": 0.06454972243679029
       },
       "definition": "all decision rewards 0 except final decision = sign(final_self_hp-final_opp_hp)",
       "round_return": {
         "max_abs": 1.0,
         "mean": 0.0,
-        "mean_abs": 0.020833333333333332,
+        "mean_abs": 0.041666666666666664,
         "n": 96,
-        "negative": 1,
-        "nonzero": 2,
-        "nonzero_rate": 0.020833333333333332,
+        "negative": 2,
+        "nonzero": 4,
+        "nonzero_rate": 0.041666666666666664,
         "p95_abs": 0.0,
-        "positive": 1,
-        "std": 0.14433756729740643
+        "positive": 2,
+        "std": 0.2041241452319315
       }
     },
     "R1_terminal_sign_plus_margin": {
       "decision_reward": {
-        "max_abs": 1.0125,
+        "max_abs": 1.075,
         "mean": 0.0,
-        "mean_abs": 0.0021093749999999997,
+        "mean_abs": 0.0043749999999999995,
         "n": 960,
-        "negative": 1,
-        "nonzero": 2,
-        "nonzero_rate": 0.0020833333333333333,
+        "negative": 2,
+        "nonzero": 4,
+        "nonzero_rate": 0.004166666666666667,
         "p95_abs": 0.0,
-        "positive": 1,
-        "std": 0.04621409078949839
+        "positive": 2,
+        "std": 0.06779641706363741
       },
       "definition": "all decision rewards 0 except final = sign(margin)+margin/max_hp",
       "round_return": {
-        "max_abs": 1.0125,
+        "max_abs": 1.075,
         "mean": 0.0,
-        "mean_abs": 0.021093749999999998,
+        "mean_abs": 0.04374999999999999,
         "n": 96,
-        "negative": 1,
-        "nonzero": 2,
-        "nonzero_rate": 0.020833333333333332,
+        "negative": 2,
+        "nonzero": 4,
+        "nonzero_rate": 0.041666666666666664,
         "p95_abs": 0.0,
-        "positive": 1,
-        "std": 0.146141786888624
+        "positive": 2,
+        "std": 0.2143910951197989
       }
     },
     "R2_damage_local_plus_terminal_grid": {
@@ -61,320 +61,291 @@
           "damage_unit_hp": 10.0,
           "damage_weight_per_damage_unit": 0.05,
           "decision_reward": {
-            "max_abs": 0.25,
+            "max_abs": 0.3,
             "mean": 0.0,
-            "mean_abs": 0.00078125,
+            "mean_abs": 0.0014583333333333332,
             "n": 960,
-            "negative": 3,
-            "nonzero": 6,
-            "nonzero_rate": 0.00625,
+            "negative": 5,
+            "nonzero": 10,
+            "nonzero_rate": 0.010416666666666666,
             "p95_abs": 0.0,
-            "positive": 3,
-            "std": 0.012129938856674698
+            "positive": 5,
+            "std": 0.018257418583505537
           },
           "round_return": {
-            "max_abs": 0.275,
+            "max_abs": 0.4,
             "mean": 0.0,
-            "mean_abs": 0.005729166666666667,
+            "mean_abs": 0.014583333333333332,
             "n": 96,
-            "negative": 1,
-            "nonzero": 2,
-            "nonzero_rate": 0.020833333333333332,
+            "negative": 2,
+            "nonzero": 4,
+            "nonzero_rate": 0.041666666666666664,
             "p95_abs": 0.0,
-            "positive": 1,
-            "std": 0.03969283100678678
-          },
-          "terminal_bonus": 0.25
-        },
-        {
-          "damage_unit_hp": 10.0,
-          "damage_weight_per_damage_unit": 0.05,
-          "decision_reward": {
-            "max_abs": 0.5,
-            "mean": 0.0,
-            "mean_abs": 0.0013020833333333333,
-            "n": 960,
-            "negative": 3,
-            "nonzero": 6,
-            "nonzero_rate": 0.00625,
-            "p95_abs": 0.0,
-            "positive": 3,
-            "std": 0.0231896618489073
-          },
-          "round_return": {
-            "max_abs": 0.525,
-            "mean": 0.0,
-            "mean_abs": 0.010937500000000001,
-            "n": 96,
-            "negative": 1,
-            "nonzero": 2,
-            "nonzero_rate": 0.020833333333333332,
-            "p95_abs": 0.0,
-            "positive": 1,
-            "std": 0.07577722283113839
-          },
-          "terminal_bonus": 0.5
-        },
-        {
-          "damage_unit_hp": 10.0,
-          "damage_weight_per_damage_unit": 0.05,
-          "decision_reward": {
-            "max_abs": 1.0,
-            "mean": 0.0,
-            "mean_abs": 0.00234375,
-            "n": 960,
-            "negative": 3,
-            "nonzero": 6,
-            "nonzero_rate": 0.00625,
-            "p95_abs": 0.0,
-            "positive": 3,
-            "std": 0.0458285982402546
-          },
-          "round_return": {
-            "max_abs": 1.025,
-            "mean": 0.0,
-            "mean_abs": 0.021354166666666664,
-            "n": 96,
-            "negative": 1,
-            "nonzero": 2,
-            "nonzero_rate": 0.020833333333333332,
-            "p95_abs": 0.0,
-            "positive": 1,
-            "std": 0.1479460064798416
-          },
-          "terminal_bonus": 1.0
-        },
-        {
-          "damage_unit_hp": 10.0,
-          "damage_weight_per_damage_unit": 0.1,
-          "decision_reward": {
-            "max_abs": 0.25,
-            "mean": 0.0,
-            "mean_abs": 0.0010416666666666667,
-            "n": 960,
-            "negative": 3,
-            "nonzero": 6,
-            "nonzero_rate": 0.00625,
-            "p95_abs": 0.0,
-            "positive": 3,
-            "std": 0.014068285846778444
-          },
-          "round_return": {
-            "max_abs": 0.30000000000000004,
-            "mean": 0.0,
-            "mean_abs": 0.006250000000000001,
-            "n": 96,
-            "negative": 1,
-            "nonzero": 2,
-            "nonzero_rate": 0.020833333333333332,
-            "p95_abs": 0.0,
-            "positive": 1,
-            "std": 0.04330127018922194
-          },
-          "terminal_bonus": 0.25
-        },
-        {
-          "damage_unit_hp": 10.0,
-          "damage_weight_per_damage_unit": 0.1,
-          "decision_reward": {
-            "max_abs": 0.5,
-            "mean": 0.0,
-            "mean_abs": 0.0015625,
-            "n": 960,
-            "negative": 3,
-            "nonzero": 6,
-            "nonzero_rate": 0.00625,
-            "p95_abs": 0.0,
-            "positive": 3,
-            "std": 0.024259877713349396
-          },
-          "round_return": {
-            "max_abs": 0.55,
-            "mean": 0.0,
-            "mean_abs": 0.011458333333333334,
-            "n": 96,
-            "negative": 1,
-            "nonzero": 2,
-            "nonzero_rate": 0.020833333333333332,
-            "p95_abs": 0.0,
-            "positive": 1,
-            "std": 0.07938566201357355
-          },
-          "terminal_bonus": 0.5
-        },
-        {
-          "damage_unit_hp": 10.0,
-          "damage_weight_per_damage_unit": 0.1,
-          "decision_reward": {
-            "max_abs": 1.0,
-            "mean": 0.0,
-            "mean_abs": 0.0026041666666666665,
-            "n": 960,
-            "negative": 3,
-            "nonzero": 6,
-            "nonzero_rate": 0.00625,
-            "p95_abs": 0.0,
-            "positive": 3,
-            "std": 0.0463793236978146
-          },
-          "round_return": {
-            "max_abs": 1.05,
-            "mean": 0.0,
-            "mean_abs": 0.021875000000000002,
-            "n": 96,
-            "negative": 1,
-            "nonzero": 2,
-            "nonzero_rate": 0.020833333333333332,
-            "p95_abs": 0.0,
-            "positive": 1,
-            "std": 0.15155444566227677
-          },
-          "terminal_bonus": 1.0
-        },
-        {
-          "damage_unit_hp": 10.0,
-          "damage_weight_per_damage_unit": 0.25,
-          "decision_reward": {
-            "max_abs": 0.375,
-            "mean": 0.0,
-            "mean_abs": 0.0018229166666666667,
-            "n": 960,
-            "negative": 3,
-            "nonzero": 6,
-            "nonzero_rate": 0.00625,
-            "p95_abs": 0.0,
-            "positive": 3,
-            "std": 0.02352414539715878
-          },
-          "round_return": {
-            "max_abs": 0.375,
-            "mean": 0.0,
-            "mean_abs": 0.0078125,
-            "n": 96,
-            "negative": 1,
-            "nonzero": 2,
-            "nonzero_rate": 0.020833333333333332,
-            "p95_abs": 0.0,
-            "positive": 1,
-            "std": 0.05412658773652741
-          },
-          "terminal_bonus": 0.25
-        },
-        {
-          "damage_unit_hp": 10.0,
-          "damage_weight_per_damage_unit": 0.25,
-          "decision_reward": {
-            "max_abs": 0.5,
-            "mean": 0.0,
-            "mean_abs": 0.00234375,
-            "n": 960,
-            "negative": 3,
-            "nonzero": 6,
-            "nonzero_rate": 0.00625,
-            "p95_abs": 0.0,
-            "positive": 3,
-            "std": 0.03072475250781797
-          },
-          "round_return": {
-            "max_abs": 0.625,
-            "mean": 0.0,
-            "mean_abs": 0.013020833333333334,
-            "n": 96,
-            "negative": 1,
-            "nonzero": 2,
-            "nonzero_rate": 0.020833333333333332,
-            "p95_abs": 0.0,
-            "positive": 1,
-            "std": 0.09021097956087902
-          },
-          "terminal_bonus": 0.5
-        },
-        {
-          "damage_unit_hp": 10.0,
-          "damage_weight_per_damage_unit": 0.25,
-          "decision_reward": {
-            "max_abs": 1.0,
-            "mean": 0.0,
-            "mean_abs": 0.0033854166666666668,
-            "n": 960,
-            "negative": 3,
-            "nonzero": 6,
-            "nonzero_rate": 0.00625,
-            "p95_abs": 0.0,
-            "positive": 3,
-            "std": 0.05006506183624131
-          },
-          "round_return": {
-            "max_abs": 1.125,
-            "mean": 0.0,
-            "mean_abs": 0.0234375,
-            "n": 96,
-            "negative": 1,
-            "nonzero": 2,
-            "nonzero_rate": 0.020833333333333332,
-            "p95_abs": 0.0,
-            "positive": 1,
-            "std": 0.16237976320958225
-          },
-          "terminal_bonus": 1.0
-        },
-        {
-          "damage_unit_hp": 10.0,
-          "damage_weight_per_damage_unit": 0.5,
-          "decision_reward": {
-            "max_abs": 0.75,
-            "mean": 0.0,
-            "mean_abs": 0.003125,
-            "n": 960,
-            "negative": 3,
-            "nonzero": 6,
-            "nonzero_rate": 0.00625,
-            "p95_abs": 0.0,
-            "positive": 3,
-            "std": 0.042695628191498324
-          },
-          "round_return": {
-            "max_abs": 0.5,
-            "mean": 0.0,
-            "mean_abs": 0.010416666666666666,
-            "n": 96,
-            "negative": 1,
-            "nonzero": 2,
-            "nonzero_rate": 0.020833333333333332,
-            "p95_abs": 0.0,
-            "positive": 1,
+            "positive": 2,
             "std": 0.07216878364870322
           },
           "terminal_bonus": 0.25
         },
         {
           "damage_unit_hp": 10.0,
+          "damage_weight_per_damage_unit": 0.05,
+          "decision_reward": {
+            "max_abs": 0.55,
+            "mean": 0.0,
+            "mean_abs": 0.0025,
+            "n": 960,
+            "negative": 5,
+            "nonzero": 10,
+            "nonzero_rate": 0.010416666666666666,
+            "p95_abs": 0.0,
+            "positive": 5,
+            "std": 0.034156502553198666
+          },
+          "round_return": {
+            "max_abs": 0.65,
+            "mean": 0.0,
+            "mean_abs": 0.025000000000000005,
+            "n": 96,
+            "negative": 2,
+            "nonzero": 4,
+            "nonzero_rate": 0.041666666666666664,
+            "p95_abs": 0.0,
+            "positive": 2,
+            "std": 0.12289901003127189
+          },
+          "terminal_bonus": 0.5
+        },
+        {
+          "damage_unit_hp": 10.0,
+          "damage_weight_per_damage_unit": 0.05,
+          "decision_reward": {
+            "max_abs": 1.05,
+            "mean": 0.0,
+            "mean_abs": 0.004583333333333333,
+            "n": 960,
+            "negative": 5,
+            "nonzero": 10,
+            "nonzero_rate": 0.010416666666666666,
+            "p95_abs": 0.0,
+            "positive": 5,
+            "std": 0.06630108093638695
+          },
+          "round_return": {
+            "max_abs": 1.1500000000000001,
+            "mean": 0.0,
+            "mean_abs": 0.04583333333333334,
+            "n": 96,
+            "negative": 2,
+            "nonzero": 4,
+            "nonzero_rate": 0.041666666666666664,
+            "p95_abs": 0.0,
+            "positive": 2,
+            "std": 0.22476839932101964
+          },
+          "terminal_bonus": 1.0
+        },
+        {
+          "damage_unit_hp": 10.0,
+          "damage_weight_per_damage_unit": 0.1,
+          "decision_reward": {
+            "max_abs": 0.35,
+            "mean": 0.0,
+            "mean_abs": 0.0018750000000000001,
+            "n": 960,
+            "negative": 5,
+            "nonzero": 10,
+            "nonzero_rate": 0.010416666666666666,
+            "p95_abs": 0.0,
+            "positive": 5,
+            "std": 0.02116404183200049
+          },
+          "round_return": {
+            "max_abs": 0.55,
+            "mean": 0.0,
+            "mean_abs": 0.01875,
+            "n": 96,
+            "negative": 2,
+            "nonzero": 4,
+            "nonzero_rate": 0.041666666666666664,
+            "p95_abs": 0.0,
+            "positive": 2,
+            "std": 0.09409658158863513
+          },
+          "terminal_bonus": 0.25
+        },
+        {
+          "damage_unit_hp": 10.0,
+          "damage_weight_per_damage_unit": 0.1,
+          "decision_reward": {
+            "max_abs": 0.6,
+            "mean": 0.0,
+            "mean_abs": 0.0029166666666666664,
+            "n": 960,
+            "negative": 5,
+            "nonzero": 10,
+            "nonzero_rate": 0.010416666666666666,
+            "p95_abs": 0.0,
+            "positive": 5,
+            "std": 0.03651483716701107
+          },
+          "round_return": {
+            "max_abs": 0.8,
+            "mean": 0.0,
+            "mean_abs": 0.029166666666666664,
+            "n": 96,
+            "negative": 2,
+            "nonzero": 4,
+            "nonzero_rate": 0.041666666666666664,
+            "p95_abs": 0.0,
+            "positive": 2,
+            "std": 0.14433756729740643
+          },
+          "terminal_bonus": 0.5
+        },
+        {
+          "damage_unit_hp": 10.0,
+          "damage_weight_per_damage_unit": 0.1,
+          "decision_reward": {
+            "max_abs": 1.1,
+            "mean": 0.0,
+            "mean_abs": 0.005,
+            "n": 960,
+            "negative": 5,
+            "nonzero": 10,
+            "nonzero_rate": 0.010416666666666666,
+            "p95_abs": 0.0,
+            "positive": 5,
+            "std": 0.06831300510639733
+          },
+          "round_return": {
+            "max_abs": 1.3,
+            "mean": 0.0,
+            "mean_abs": 0.05000000000000001,
+            "n": 96,
+            "negative": 2,
+            "nonzero": 4,
+            "nonzero_rate": 0.041666666666666664,
+            "p95_abs": 0.0,
+            "positive": 2,
+            "std": 0.24579802006254378
+          },
+          "terminal_bonus": 1.0
+        },
+        {
+          "damage_unit_hp": 10.0,
+          "damage_weight_per_damage_unit": 0.25,
+          "decision_reward": {
+            "max_abs": 0.5,
+            "mean": 0.0,
+            "mean_abs": 0.003125,
+            "n": 960,
+            "negative": 5,
+            "nonzero": 10,
+            "nonzero_rate": 0.010416666666666666,
+            "p95_abs": 0.0,
+            "positive": 5,
+            "std": 0.032274861218395144
+          },
+          "round_return": {
+            "max_abs": 1.0,
+            "mean": 0.0,
+            "mean_abs": 0.03125,
+            "n": 96,
+            "negative": 2,
+            "nonzero": 4,
+            "nonzero_rate": 0.041666666666666664,
+            "p95_abs": 0.0,
+            "positive": 2,
+            "std": 0.1613743060919757
+          },
+          "terminal_bonus": 0.25
+        },
+        {
+          "damage_unit_hp": 10.0,
+          "damage_weight_per_damage_unit": 0.25,
+          "decision_reward": {
+            "max_abs": 0.75,
+            "mean": 0.0,
+            "mean_abs": 0.004166666666666667,
+            "n": 960,
+            "negative": 5,
+            "nonzero": 10,
+            "nonzero_rate": 0.010416666666666666,
+            "p95_abs": 0.0,
+            "positive": 5,
+            "std": 0.04564354645876384
+          },
+          "round_return": {
+            "max_abs": 1.25,
+            "mean": 0.0,
+            "mean_abs": 0.041666666666666664,
+            "n": 96,
+            "negative": 2,
+            "nonzero": 4,
+            "nonzero_rate": 0.041666666666666664,
+            "p95_abs": 0.0,
+            "positive": 2,
+            "std": 0.21040635288254328
+          },
+          "terminal_bonus": 0.5
+        },
+        {
+          "damage_unit_hp": 10.0,
+          "damage_weight_per_damage_unit": 0.25,
+          "decision_reward": {
+            "max_abs": 1.25,
+            "mean": 0.0,
+            "mean_abs": 0.00625,
+            "n": 960,
+            "negative": 5,
+            "nonzero": 10,
+            "nonzero_rate": 0.010416666666666666,
+            "p95_abs": 0.0,
+            "positive": 5,
+            "std": 0.07569125885243728
+          },
+          "round_return": {
+            "max_abs": 1.75,
+            "mean": 0.0,
+            "mean_abs": 0.0625,
+            "n": 96,
+            "negative": 2,
+            "nonzero": 4,
+            "nonzero_rate": 0.041666666666666664,
+            "p95_abs": 0.0,
+            "positive": 2,
+            "std": 0.31040967553648624
+          },
+          "terminal_bonus": 1.0
+        },
+        {
+          "damage_unit_hp": 10.0,
           "damage_weight_per_damage_unit": 0.5,
           "decision_reward": {
             "max_abs": 0.75,
             "mean": 0.0,
-            "mean_abs": 0.0036458333333333334,
+            "mean_abs": 0.005208333333333333,
             "n": 960,
-            "negative": 3,
-            "nonzero": 6,
-            "nonzero_rate": 0.00625,
+            "negative": 5,
+            "nonzero": 10,
+            "nonzero_rate": 0.010416666666666666,
             "p95_abs": 0.0,
-            "positive": 3,
-            "std": 0.04704829079431756
+            "positive": 5,
+            "std": 0.053521802411104706
           },
           "round_return": {
-            "max_abs": 0.75,
+            "max_abs": 1.75,
             "mean": 0.0,
-            "mean_abs": 0.015625,
+            "mean_abs": 0.052083333333333336,
             "n": 96,
-            "negative": 1,
-            "nonzero": 2,
-            "nonzero_rate": 0.020833333333333332,
+            "negative": 2,
+            "nonzero": 4,
+            "nonzero_rate": 0.041666666666666664,
             "p95_abs": 0.0,
-            "positive": 1,
-            "std": 0.10825317547305482
+            "positive": 2,
+            "std": 0.2748105407973525
           },
-          "terminal_bonus": 0.5
+          "terminal_bonus": 0.25
         },
         {
           "damage_unit_hp": 10.0,
@@ -382,26 +353,55 @@
           "decision_reward": {
             "max_abs": 1.0,
             "mean": 0.0,
-            "mean_abs": 0.0046875,
+            "mean_abs": 0.00625,
             "n": 960,
-            "negative": 3,
-            "nonzero": 6,
-            "nonzero_rate": 0.00625,
+            "negative": 5,
+            "nonzero": 10,
+            "nonzero_rate": 0.010416666666666666,
             "p95_abs": 0.0,
-            "positive": 3,
-            "std": 0.06144950501563594
+            "positive": 5,
+            "std": 0.06454972243679029
           },
           "round_return": {
-            "max_abs": 1.25,
+            "max_abs": 2.0,
             "mean": 0.0,
-            "mean_abs": 0.026041666666666668,
+            "mean_abs": 0.0625,
             "n": 96,
-            "negative": 1,
-            "nonzero": 2,
-            "nonzero_rate": 0.020833333333333332,
+            "negative": 2,
+            "nonzero": 4,
+            "nonzero_rate": 0.041666666666666664,
             "p95_abs": 0.0,
-            "positive": 1,
-            "std": 0.18042195912175804
+            "positive": 2,
+            "std": 0.3227486121839514
+          },
+          "terminal_bonus": 0.5
+        },
+        {
+          "damage_unit_hp": 10.0,
+          "damage_weight_per_damage_unit": 0.5,
+          "decision_reward": {
+            "max_abs": 1.5,
+            "mean": 0.0,
+            "mean_abs": 0.008333333333333333,
+            "n": 960,
+            "negative": 5,
+            "nonzero": 10,
+            "nonzero_rate": 0.010416666666666666,
+            "p95_abs": 0.0,
+            "positive": 5,
+            "std": 0.09128709291752768
+          },
+          "round_return": {
+            "max_abs": 2.5,
+            "mean": 0.0,
+            "mean_abs": 0.08333333333333333,
+            "n": 96,
+            "negative": 2,
+            "nonzero": 4,
+            "nonzero_rate": 0.041666666666666664,
+            "p95_abs": 0.0,
+            "positive": 2,
+            "std": 0.42081270576508656
           },
           "terminal_bonus": 1.0
         },
@@ -409,28 +409,28 @@
           "damage_unit_hp": 10.0,
           "damage_weight_per_damage_unit": 1.0,
           "decision_reward": {
-            "max_abs": 1.5,
+            "max_abs": 1.25,
             "mean": 0.0,
-            "mean_abs": 0.005729166666666666,
+            "mean_abs": 0.009375,
             "n": 960,
-            "negative": 3,
-            "nonzero": 6,
-            "nonzero_rate": 0.00625,
+            "negative": 5,
+            "nonzero": 10,
+            "nonzero_rate": 0.010416666666666666,
             "p95_abs": 0.0,
-            "positive": 3,
-            "std": 0.08307250848907036
+            "positive": 5,
+            "std": 0.09816015824491456
           },
           "round_return": {
-            "max_abs": 0.75,
+            "max_abs": 3.25,
             "mean": 0.0,
-            "mean_abs": 0.015625,
+            "mean_abs": 0.09375,
             "n": 96,
-            "negative": 1,
-            "nonzero": 2,
-            "nonzero_rate": 0.020833333333333332,
+            "negative": 2,
+            "nonzero": 4,
+            "nonzero_rate": 0.041666666666666664,
             "p95_abs": 0.0,
-            "positive": 1,
-            "std": 0.10825317547305482
+            "positive": 2,
+            "std": 0.5025974200756175
           },
           "terminal_bonus": 0.25
         },
@@ -440,26 +440,26 @@
           "decision_reward": {
             "max_abs": 1.5,
             "mean": 0.0,
-            "mean_abs": 0.00625,
+            "mean_abs": 0.010416666666666666,
             "n": 960,
-            "negative": 3,
-            "nonzero": 6,
-            "nonzero_rate": 0.00625,
+            "negative": 5,
+            "nonzero": 10,
+            "nonzero_rate": 0.010416666666666666,
             "p95_abs": 0.0,
-            "positive": 3,
-            "std": 0.08539125638299665
+            "positive": 5,
+            "std": 0.10704360482220941
           },
           "round_return": {
-            "max_abs": 1.0,
+            "max_abs": 3.5,
             "mean": 0.0,
-            "mean_abs": 0.020833333333333332,
+            "mean_abs": 0.10416666666666667,
             "n": 96,
-            "negative": 1,
-            "nonzero": 2,
-            "nonzero_rate": 0.020833333333333332,
+            "negative": 2,
+            "nonzero": 4,
+            "nonzero_rate": 0.041666666666666664,
             "p95_abs": 0.0,
-            "positive": 1,
-            "std": 0.14433756729740643
+            "positive": 2,
+            "std": 0.549621081594705
           },
           "terminal_bonus": 0.5
         },
@@ -467,28 +467,28 @@
           "damage_unit_hp": 10.0,
           "damage_weight_per_damage_unit": 1.0,
           "decision_reward": {
-            "max_abs": 1.5,
+            "max_abs": 2.0,
             "mean": 0.0,
-            "mean_abs": 0.007291666666666667,
+            "mean_abs": 0.0125,
             "n": 960,
-            "negative": 3,
-            "nonzero": 6,
-            "nonzero_rate": 0.00625,
+            "negative": 5,
+            "nonzero": 10,
+            "nonzero_rate": 0.010416666666666666,
             "p95_abs": 0.0,
-            "positive": 3,
-            "std": 0.09409658158863513
+            "positive": 5,
+            "std": 0.12909944487358058
           },
           "round_return": {
-            "max_abs": 1.5,
+            "max_abs": 4.0,
             "mean": 0.0,
-            "mean_abs": 0.03125,
+            "mean_abs": 0.125,
             "n": 96,
-            "negative": 1,
-            "nonzero": 2,
-            "nonzero_rate": 0.020833333333333332,
+            "negative": 2,
+            "nonzero": 4,
+            "nonzero_rate": 0.041666666666666664,
             "p95_abs": 0.0,
-            "positive": 1,
-            "std": 0.21650635094610965
+            "positive": 2,
+            "std": 0.6454972243679028
           },
           "terminal_bonus": 1.0
         }
@@ -514,56 +514,56 @@
   "learning_performed": false,
   "observed": {
     "action_counts_by_id": {
-      "1": 15,
-      "2": 163,
-      "3": 6,
-      "4": 99,
-      "5": 13,
-      "6": 634,
-      "7": 30
+      "1": 12,
+      "2": 246,
+      "3": 17,
+      "4": 79,
+      "5": 10,
+      "6": 569,
+      "7": 27
     },
     "damage_component_units": {
-      "max_abs": 1.5,
+      "max_abs": 1.0,
       "mean": 0.0,
-      "mean_abs": 0.005208333333333333,
+      "mean_abs": 0.008333333333333333,
       "n": 960,
+      "negative": 4,
+      "nonzero": 8,
+      "nonzero_rate": 0.008333333333333333,
+      "p95_abs": 0.0,
+      "positive": 4,
+      "std": 0.09128709291752768
+    },
+    "damage_window_rate": 0.008333333333333333,
+    "damage_windows_per_brain": 8,
+    "final_hp_margin": {
+      "max_abs": 30.0,
+      "mean": 0.0,
+      "mean_abs": 0.8333333333333334,
+      "n": 96,
       "negative": 2,
       "nonzero": 4,
-      "nonzero_rate": 0.004166666666666667,
+      "nonzero_rate": 0.041666666666666664,
       "p95_abs": 0.0,
       "positive": 2,
-      "std": 0.08228507357554792
+      "std": 4.564354645876384
     },
-    "damage_window_rate": 0.004166666666666667,
-    "damage_windows_per_brain": 4,
-    "final_hp_margin": {
-      "max_abs": 5.0,
-      "mean": 0.0,
-      "mean_abs": 0.10416666666666667,
-      "n": 96,
-      "negative": 1,
-      "nonzero": 2,
-      "nonzero_rate": 0.020833333333333332,
-      "p95_abs": 0.0,
-      "positive": 1,
-      "std": 0.7216878364870322
-    },
-    "rounds_with_any_damage_signal_per_brain": 2,
+    "rounds_with_any_damage_signal_per_brain": 4,
     "terminal_outcomes": {
       "max_abs": 1.0,
       "mean": 0.0,
-      "mean_abs": 0.020833333333333332,
+      "mean_abs": 0.041666666666666664,
       "n": 96,
-      "negative": 1,
-      "nonzero": 2,
-      "nonzero_rate": 0.020833333333333332,
+      "negative": 2,
+      "nonzero": 4,
+      "nonzero_rate": 0.041666666666666664,
       "p95_abs": 0.0,
-      "positive": 1,
-      "std": 0.14433756729740643
+      "positive": 2,
+      "std": 0.2041241452319315
     }
   },
   "schema_version": 1,
-  "source_baseline_run_id": 50542092332,
-  "source_baseline_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/50542092332",
+  "source_baseline_run_id": 50585457813,
+  "source_baseline_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/50585457813",
   "status": "PASS"
 }
