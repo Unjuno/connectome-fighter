@@ -7,138 +7,103 @@
       "damage_weight_per_10hp": 0.1,
       "decision_reward": {
         "max_abs": 0.011979166666666667,
-        "mean": -0.0007298177083333334,
-        "mean_abs": 0.0012701822916666669,
+        "mean": -0.0006310763888888889,
+        "mean_abs": 0.0013689236111111111,
         "n": 960,
         "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
         "p95_abs": 0.01,
-        "positive": 40,
-        "std": 0.0034547552675086184
+        "positive": 52,
+        "std": 0.0036150122282300376
       },
       "no_damage_draw_penalty": 0.01,
       "potential_events": {
         "negative": 0,
-        "positive": 40
+        "positive": 52
       },
       "potential_weight": 0.05,
       "round_return": {
         "max_abs": 0.01,
-        "mean": -0.007298177083333334,
-        "mean_abs": 0.009090711805555556,
-        "n": 96,
-        "negative": 82,
-        "nonzero": 96,
-        "nonzero_rate": 1.0,
-        "p95_abs": 0.01,
-        "positive": 14,
-        "std": 0.0057150000927957455
-      },
-      "terminal_win_loss_bonus": 1.0
-    },
-    {
-      "contact_band_px": 120.0,
-      "damage_weight_per_10hp": 0.1,
-      "decision_reward": {
-        "max_abs": 0.02,
-        "mean": -0.0017298177083333334,
-        "mean_abs": 0.0022701822916666664,
-        "n": 960,
-        "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
-        "p95_abs": 0.02,
-        "positive": 40,
-        "std": 0.006282968927323442
-      },
-      "no_damage_draw_penalty": 0.02,
-      "potential_events": {
-        "negative": 0,
-        "positive": 40
-      },
-      "potential_weight": 0.05,
-      "round_return": {
-        "max_abs": 0.02,
-        "mean": -0.017298177083333335,
-        "mean_abs": 0.017298177083333335,
-        "n": 96,
-        "negative": 96,
-        "nonzero": 96,
-        "nonzero_rate": 1.0,
-        "p95_abs": 0.02,
-        "positive": 0,
-        "std": 0.0057150000927957455
-      },
-      "terminal_win_loss_bonus": 1.0
-    },
-    {
-      "contact_band_px": 120.0,
-      "damage_weight_per_10hp": 0.1,
-      "decision_reward": {
-        "max_abs": 0.05,
-        "mean": -0.004729817708333334,
-        "mean_abs": 0.0052701822916666665,
-        "n": 960,
-        "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
-        "p95_abs": 0.05,
-        "positive": 40,
-        "std": 0.015168941699792767
-      },
-      "no_damage_draw_penalty": 0.05,
-      "potential_events": {
-        "negative": 0,
-        "positive": 40
-      },
-      "potential_weight": 0.05,
-      "round_return": {
-        "max_abs": 0.05,
-        "mean": -0.04729817708333334,
-        "mean_abs": 0.04729817708333334,
-        "n": 96,
-        "negative": 96,
-        "nonzero": 96,
-        "nonzero_rate": 1.0,
-        "p95_abs": 0.05,
-        "positive": 0,
-        "std": 0.0057150000927957455
-      },
-      "terminal_win_loss_bonus": 1.0
-    },
-    {
-      "contact_band_px": 120.0,
-      "damage_weight_per_10hp": 0.1,
-      "decision_reward": {
-        "max_abs": 0.023958333333333335,
-        "mean": -0.0004596354166666667,
-        "mean_abs": 0.0015403645833333333,
-        "n": 960,
-        "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
-        "p95_abs": 0.01,
-        "positive": 40,
-        "std": 0.004434028266356397
-      },
-      "no_damage_draw_penalty": 0.01,
-      "potential_events": {
-        "negative": 0,
-        "positive": 40
-      },
-      "potential_weight": 0.1,
-      "round_return": {
-        "max_abs": 0.02229166666666666,
-        "mean": -0.004596354166666668,
-        "mean_abs": 0.011236979166666666,
+        "mean": -0.006310763888888889,
+        "mean_abs": 0.008871527777777779,
         "n": 96,
         "negative": 76,
         "nonzero": 96,
         "nonzero_rate": 1.0,
-        "p95_abs": 0.02229166666666666,
+        "p95_abs": 0.01,
         "positive": 20,
-        "std": 0.01143000018559149
+        "std": 0.006511140006113003
+      },
+      "terminal_win_loss_bonus": 1.0
+    },
+    {
+      "contact_band_px": 120.0,
+      "damage_weight_per_10hp": 0.1,
+      "decision_reward": {
+        "max_abs": 0.02,
+        "mean": -0.001631076388888889,
+        "mean_abs": 0.002368923611111111,
+        "n": 960,
+        "negative": 96,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
+        "p95_abs": 0.02,
+        "positive": 52,
+        "std": 0.006387969993078781
+      },
+      "no_damage_draw_penalty": 0.02,
+      "potential_events": {
+        "negative": 0,
+        "positive": 52
+      },
+      "potential_weight": 0.05,
+      "round_return": {
+        "max_abs": 0.02,
+        "mean": -0.01631076388888889,
+        "mean_abs": 0.01631076388888889,
+        "n": 96,
+        "negative": 96,
+        "nonzero": 96,
+        "nonzero_rate": 1.0,
+        "p95_abs": 0.02,
+        "positive": 0,
+        "std": 0.006511140006113003
+      },
+      "terminal_win_loss_bonus": 1.0
+    },
+    {
+      "contact_band_px": 120.0,
+      "damage_weight_per_10hp": 0.1,
+      "decision_reward": {
+        "max_abs": 0.05,
+        "mean": -0.0046310763888888894,
+        "mean_abs": 0.005368923611111112,
+        "n": 960,
+        "negative": 96,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
+        "p95_abs": 0.05,
+        "positive": 52,
+        "std": 0.01523219295765195
+      },
+      "no_damage_draw_penalty": 0.05,
+      "potential_events": {
+        "negative": 0,
+        "positive": 52
+      },
+      "potential_weight": 0.05,
+      "round_return": {
+        "max_abs": 0.05,
+        "mean": -0.04631076388888889,
+        "mean_abs": 0.04631076388888889,
+        "n": 96,
+        "negative": 96,
+        "nonzero": 96,
+        "nonzero_rate": 1.0,
+        "p95_abs": 0.05,
+        "positive": 0,
+        "std": 0.006511140006113003
       },
       "terminal_win_loss_bonus": 1.0
     },
@@ -147,33 +112,68 @@
       "damage_weight_per_10hp": 0.1,
       "decision_reward": {
         "max_abs": 0.023958333333333335,
-        "mean": -0.0014596354166666668,
-        "mean_abs": 0.0025403645833333337,
+        "mean": -0.0002621527777777778,
+        "mean_abs": 0.0017378472222222224,
         "n": 960,
         "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
+        "p95_abs": 0.01,
+        "positive": 52,
+        "std": 0.0048782742026834
+      },
+      "no_damage_draw_penalty": 0.01,
+      "potential_events": {
+        "negative": 0,
+        "positive": 52
+      },
+      "potential_weight": 0.1,
+      "round_return": {
+        "max_abs": 0.02229166666666666,
+        "mean": -0.0026215277777777795,
+        "mean_abs": 0.011961805555555554,
+        "n": 96,
+        "negative": 70,
+        "nonzero": 96,
+        "nonzero_rate": 1.0,
+        "p95_abs": 0.02229166666666666,
+        "positive": 26,
+        "std": 0.013022280012226006
+      },
+      "terminal_win_loss_bonus": 1.0
+    },
+    {
+      "contact_band_px": 120.0,
+      "damage_weight_per_10hp": 0.1,
+      "decision_reward": {
+        "max_abs": 0.023958333333333335,
+        "mean": -0.0012621527777777778,
+        "mean_abs": 0.0027378472222222222,
+        "n": 960,
+        "negative": 96,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
         "p95_abs": 0.02,
-        "positive": 40,
-        "std": 0.006909510535017237
+        "positive": 52,
+        "std": 0.007230024456460075
       },
       "no_damage_draw_penalty": 0.02,
       "potential_events": {
         "negative": 0,
-        "positive": 40
+        "positive": 52
       },
       "potential_weight": 0.1,
       "round_return": {
         "max_abs": 0.02,
-        "mean": -0.014596354166666667,
-        "mean_abs": 0.018181423611111112,
+        "mean": -0.012621527777777778,
+        "mean_abs": 0.017743055555555557,
         "n": 96,
-        "negative": 82,
+        "negative": 76,
         "nonzero": 96,
         "nonzero_rate": 1.0,
         "p95_abs": 0.02,
-        "positive": 14,
-        "std": 0.011430000185591491
+        "positive": 20,
+        "std": 0.013022280012226006
       },
       "terminal_win_loss_bonus": 1.0
     },
@@ -182,33 +182,33 @@
       "damage_weight_per_10hp": 0.1,
       "decision_reward": {
         "max_abs": 0.05,
-        "mean": -0.0044596354166666664,
-        "mean_abs": 0.005540364583333334,
+        "mean": -0.004262152777777778,
+        "mean_abs": 0.005737847222222222,
         "n": 960,
         "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
         "p95_abs": 0.05,
-        "positive": 40,
-        "std": 0.015491401593578103
+        "positive": 52,
+        "std": 0.015674831322038018
       },
       "no_damage_draw_penalty": 0.05,
       "potential_events": {
         "negative": 0,
-        "positive": 40
+        "positive": 52
       },
       "potential_weight": 0.1,
       "round_return": {
         "max_abs": 0.05,
-        "mean": -0.044596354166666664,
-        "mean_abs": 0.044596354166666664,
+        "mean": -0.04262152777777778,
+        "mean_abs": 0.04262152777777778,
         "n": 96,
         "negative": 96,
         "nonzero": 96,
         "nonzero_rate": 1.0,
         "p95_abs": 0.05,
         "positive": 0,
-        "std": 0.011430000185591491
+        "std": 0.013022280012226006
       },
       "terminal_win_loss_bonus": 1.0
     },
@@ -217,138 +217,103 @@
       "damage_weight_per_10hp": 0.1,
       "decision_reward": {
         "max_abs": 0.011979166666666666,
-        "mean": -0.0007374131944444444,
-        "mean_abs": 0.0012625868055555556,
+        "mean": -0.0006419270833333334,
+        "mean_abs": 0.0013580729166666667,
         "n": 960,
         "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
         "p95_abs": 0.01,
-        "positive": 40,
-        "std": 0.003444539140609618
+        "positive": 52,
+        "std": 0.0036013510503978474
       },
       "no_damage_draw_penalty": 0.01,
       "potential_events": {
         "negative": 0,
-        "positive": 40
+        "positive": 52
       },
       "potential_weight": 0.05,
       "round_return": {
         "max_abs": 0.01,
-        "mean": -0.0073741319444444444,
-        "mean_abs": 0.009014756944444445,
-        "n": 96,
-        "negative": 82,
-        "nonzero": 96,
-        "nonzero_rate": 1.0,
-        "p95_abs": 0.01,
-        "positive": 14,
-        "std": 0.0055364917461580175
-      },
-      "terminal_win_loss_bonus": 1.0
-    },
-    {
-      "contact_band_px": 180.0,
-      "damage_weight_per_10hp": 0.1,
-      "decision_reward": {
-        "max_abs": 0.02,
-        "mean": -0.0017374131944444444,
-        "mean_abs": 0.002262586805555556,
-        "n": 960,
-        "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
-        "p95_abs": 0.02,
-        "positive": 40,
-        "std": 0.006276147186156707
-      },
-      "no_damage_draw_penalty": 0.02,
-      "potential_events": {
-        "negative": 0,
-        "positive": 40
-      },
-      "potential_weight": 0.05,
-      "round_return": {
-        "max_abs": 0.02,
-        "mean": -0.017374131944444444,
-        "mean_abs": 0.017374131944444444,
-        "n": 96,
-        "negative": 96,
-        "nonzero": 96,
-        "nonzero_rate": 1.0,
-        "p95_abs": 0.02,
-        "positive": 0,
-        "std": 0.005536491746158017
-      },
-      "terminal_win_loss_bonus": 1.0
-    },
-    {
-      "contact_band_px": 180.0,
-      "damage_weight_per_10hp": 0.1,
-      "decision_reward": {
-        "max_abs": 0.05,
-        "mean": -0.004737413194444444,
-        "mean_abs": 0.005262586805555556,
-        "n": 960,
-        "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
-        "p95_abs": 0.05,
-        "positive": 40,
-        "std": 0.015164614875941826
-      },
-      "no_damage_draw_penalty": 0.05,
-      "potential_events": {
-        "negative": 0,
-        "positive": 40
-      },
-      "potential_weight": 0.05,
-      "round_return": {
-        "max_abs": 0.05,
-        "mean": -0.047374131944444446,
-        "mean_abs": 0.047374131944444446,
-        "n": 96,
-        "negative": 96,
-        "nonzero": 96,
-        "nonzero_rate": 1.0,
-        "p95_abs": 0.05,
-        "positive": 0,
-        "std": 0.0055364917461580175
-      },
-      "terminal_win_loss_bonus": 1.0
-    },
-    {
-      "contact_band_px": 180.0,
-      "damage_weight_per_10hp": 0.1,
-      "decision_reward": {
-        "max_abs": 0.02395833333333333,
-        "mean": -0.00047482638888888894,
-        "mean_abs": 0.001525173611111111,
-        "n": 960,
-        "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
-        "p95_abs": 0.01,
-        "positive": 40,
-        "std": 0.004405570603513734
-      },
-      "no_damage_draw_penalty": 0.01,
-      "potential_events": {
-        "negative": 0,
-        "positive": 40
-      },
-      "potential_weight": 0.1,
-      "round_return": {
-        "max_abs": 0.021249999999999998,
-        "mean": -0.0047482638888888895,
-        "mean_abs": 0.011085069444444444,
+        "mean": -0.006419270833333334,
+        "mean_abs": 0.008763020833333334,
         "n": 96,
         "negative": 76,
         "nonzero": 96,
         "nonzero_rate": 1.0,
-        "p95_abs": 0.021249999999999998,
+        "p95_abs": 0.01,
         "positive": 20,
-        "std": 0.011072983492316033
+        "std": 0.0063036838317178006
+      },
+      "terminal_win_loss_bonus": 1.0
+    },
+    {
+      "contact_band_px": 180.0,
+      "damage_weight_per_10hp": 0.1,
+      "decision_reward": {
+        "max_abs": 0.02,
+        "mean": -0.0016419270833333336,
+        "mean_abs": 0.0023580729166666667,
+        "n": 960,
+        "negative": 96,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
+        "p95_abs": 0.02,
+        "positive": 52,
+        "std": 0.006378548049637551
+      },
+      "no_damage_draw_penalty": 0.02,
+      "potential_events": {
+        "negative": 0,
+        "positive": 52
+      },
+      "potential_weight": 0.05,
+      "round_return": {
+        "max_abs": 0.02,
+        "mean": -0.016419270833333336,
+        "mean_abs": 0.016419270833333336,
+        "n": 96,
+        "negative": 96,
+        "nonzero": 96,
+        "nonzero_rate": 1.0,
+        "p95_abs": 0.02,
+        "positive": 0,
+        "std": 0.0063036838317178006
+      },
+      "terminal_win_loss_bonus": 1.0
+    },
+    {
+      "contact_band_px": 180.0,
+      "damage_weight_per_10hp": 0.1,
+      "decision_reward": {
+        "max_abs": 0.05,
+        "mean": -0.004641927083333334,
+        "mean_abs": 0.005358072916666666,
+        "n": 960,
+        "negative": 96,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
+        "p95_abs": 0.05,
+        "positive": 52,
+        "std": 0.015226106288921506
+      },
+      "no_damage_draw_penalty": 0.05,
+      "potential_events": {
+        "negative": 0,
+        "positive": 52
+      },
+      "potential_weight": 0.05,
+      "round_return": {
+        "max_abs": 0.05,
+        "mean": -0.04641927083333333,
+        "mean_abs": 0.04641927083333333,
+        "n": 96,
+        "negative": 96,
+        "nonzero": 96,
+        "nonzero_rate": 1.0,
+        "p95_abs": 0.05,
+        "positive": 0,
+        "std": 0.0063036838317178006
       },
       "terminal_win_loss_bonus": 1.0
     },
@@ -357,33 +322,68 @@
       "damage_weight_per_10hp": 0.1,
       "decision_reward": {
         "max_abs": 0.02395833333333333,
-        "mean": -0.0014748263888888888,
-        "mean_abs": 0.0025251736111111113,
+        "mean": -0.0002838541666666667,
+        "mean_abs": 0.0017161458333333332,
         "n": 960,
         "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
+        "p95_abs": 0.01,
+        "positive": 52,
+        "std": 0.004842171608497581
+      },
+      "no_damage_draw_penalty": 0.01,
+      "potential_events": {
+        "negative": 0,
+        "positive": 52
+      },
+      "potential_weight": 0.1,
+      "round_return": {
+        "max_abs": 0.021249999999999998,
+        "mean": -0.0028385416666666676,
+        "mean_abs": 0.011744791666666666,
+        "n": 96,
+        "negative": 70,
+        "nonzero": 96,
+        "nonzero_rate": 1.0,
+        "p95_abs": 0.021249999999999998,
+        "positive": 26,
+        "std": 0.012607367663435601
+      },
+      "terminal_win_loss_bonus": 1.0
+    },
+    {
+      "contact_band_px": 180.0,
+      "damage_weight_per_10hp": 0.1,
+      "decision_reward": {
+        "max_abs": 0.02395833333333333,
+        "mean": -0.0012838541666666669,
+        "mean_abs": 0.0027161458333333334,
+        "n": 960,
+        "negative": 96,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
         "p95_abs": 0.02,
-        "positive": 40,
-        "std": 0.006889078281219236
+        "positive": 52,
+        "std": 0.007202702100795695
       },
       "no_damage_draw_penalty": 0.02,
       "potential_events": {
         "negative": 0,
-        "positive": 40
+        "positive": 52
       },
       "potential_weight": 0.1,
       "round_return": {
         "max_abs": 0.02,
-        "mean": -0.014748263888888889,
-        "mean_abs": 0.01802951388888889,
+        "mean": -0.012838541666666668,
+        "mean_abs": 0.01752604166666667,
         "n": 96,
-        "negative": 82,
+        "negative": 76,
         "nonzero": 96,
         "nonzero_rate": 1.0,
         "p95_abs": 0.02,
-        "positive": 14,
-        "std": 0.011072983492316035
+        "positive": 20,
+        "std": 0.012607367663435601
       },
       "terminal_win_loss_bonus": 1.0
     },
@@ -392,33 +392,33 @@
       "damage_weight_per_10hp": 0.1,
       "decision_reward": {
         "max_abs": 0.05,
-        "mean": -0.004474826388888889,
-        "mean_abs": 0.005525173611111112,
+        "mean": -0.004283854166666668,
+        "mean_abs": 0.0057161458333333335,
         "n": 960,
         "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
         "p95_abs": 0.05,
-        "positive": 40,
-        "std": 0.015479355323508576
+        "positive": 52,
+        "std": 0.01565809032266728
       },
       "no_damage_draw_penalty": 0.05,
       "potential_events": {
         "negative": 0,
-        "positive": 40
+        "positive": 52
       },
       "potential_weight": 0.1,
       "round_return": {
         "max_abs": 0.05,
-        "mean": -0.04474826388888889,
-        "mean_abs": 0.04474826388888889,
+        "mean": -0.042838541666666674,
+        "mean_abs": 0.042838541666666674,
         "n": 96,
         "negative": 96,
         "nonzero": 96,
         "nonzero_rate": 1.0,
         "p95_abs": 0.05,
         "positive": 0,
-        "std": 0.011072983492316033
+        "std": 0.012607367663435601
       },
       "terminal_win_loss_bonus": 1.0
     },
@@ -427,138 +427,103 @@
       "damage_weight_per_10hp": 0.1,
       "decision_reward": {
         "max_abs": 0.011979166666666667,
-        "mean": -0.0007829861111111111,
-        "mean_abs": 0.001217013888888889,
+        "mean": -0.00070703125,
+        "mean_abs": 0.00129296875,
         "n": 960,
         "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
         "p95_abs": 0.01,
-        "positive": 40,
-        "std": 0.0034067101003111095
+        "positive": 52,
+        "std": 0.003551146183830067
       },
       "no_damage_draw_penalty": 0.01,
       "potential_events": {
         "negative": 0,
-        "positive": 40
+        "positive": 52
       },
       "potential_weight": 0.05,
       "round_return": {
         "max_abs": 0.01,
-        "mean": -0.007829861111111112,
-        "mean_abs": 0.008559027777777778,
-        "n": 96,
-        "negative": 82,
-        "nonzero": 96,
-        "nonzero_rate": 1.0,
-        "p95_abs": 0.01,
-        "positive": 14,
-        "std": 0.004474487489187456
-      },
-      "terminal_win_loss_bonus": 1.0
-    },
-    {
-      "contact_band_px": 240.0,
-      "damage_weight_per_10hp": 0.1,
-      "decision_reward": {
-        "max_abs": 0.02,
-        "mean": -0.001782986111111111,
-        "mean_abs": 0.002217013888888889,
-        "n": 960,
-        "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
-        "p95_abs": 0.02,
-        "positive": 40,
-        "std": 0.0062481758526260695
-      },
-      "no_damage_draw_penalty": 0.02,
-      "potential_events": {
-        "negative": 0,
-        "positive": 40
-      },
-      "potential_weight": 0.05,
-      "round_return": {
-        "max_abs": 0.02,
-        "mean": -0.017829861111111112,
-        "mean_abs": 0.017829861111111112,
-        "n": 96,
-        "negative": 96,
-        "nonzero": 96,
-        "nonzero_rate": 1.0,
-        "p95_abs": 0.02,
-        "positive": 0,
-        "std": 0.004474487489187456
-      },
-      "terminal_win_loss_bonus": 1.0
-    },
-    {
-      "contact_band_px": 240.0,
-      "damage_weight_per_10hp": 0.1,
-      "decision_reward": {
-        "max_abs": 0.05,
-        "mean": -0.004782986111111111,
-        "mean_abs": 0.005217013888888889,
-        "n": 960,
-        "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
-        "p95_abs": 0.05,
-        "positive": 40,
-        "std": 0.015144034628152198
-      },
-      "no_damage_draw_penalty": 0.05,
-      "potential_events": {
-        "negative": 0,
-        "positive": 40
-      },
-      "potential_weight": 0.05,
-      "round_return": {
-        "max_abs": 0.05,
-        "mean": -0.047829861111111115,
-        "mean_abs": 0.047829861111111115,
-        "n": 96,
-        "negative": 96,
-        "nonzero": 96,
-        "nonzero_rate": 1.0,
-        "p95_abs": 0.05,
-        "positive": 0,
-        "std": 0.0044744874891874545
-      },
-      "terminal_win_loss_bonus": 1.0
-    },
-    {
-      "contact_band_px": 240.0,
-      "damage_weight_per_10hp": 0.1,
-      "decision_reward": {
-        "max_abs": 0.023958333333333335,
-        "mean": -0.0005659722222222223,
-        "mean_abs": 0.0014340277777777778,
-        "n": 960,
-        "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
-        "p95_abs": 0.01,
-        "positive": 40,
-        "std": 0.004307509637213986
-      },
-      "no_damage_draw_penalty": 0.01,
-      "potential_events": {
-        "negative": 0,
-        "positive": 40
-      },
-      "potential_weight": 0.1,
-      "round_return": {
-        "max_abs": 0.015000000000000001,
-        "mean": -0.005659722222222222,
-        "mean_abs": 0.01017361111111111,
+        "mean": -0.007070312499999999,
+        "mean_abs": 0.008111979166666667,
         "n": 96,
         "negative": 76,
         "nonzero": 96,
         "nonzero_rate": 1.0,
-        "p95_abs": 0.015000000000000001,
+        "p95_abs": 0.01,
         "positive": 20,
-        "std": 0.008948974978374913
+        "std": 0.005066007845692852
+      },
+      "terminal_win_loss_bonus": 1.0
+    },
+    {
+      "contact_band_px": 240.0,
+      "damage_weight_per_10hp": 0.1,
+      "decision_reward": {
+        "max_abs": 0.02,
+        "mean": -0.00170703125,
+        "mean_abs": 0.00229296875,
+        "n": 960,
+        "negative": 96,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
+        "p95_abs": 0.02,
+        "positive": 52,
+        "std": 0.006340077027838924
+      },
+      "no_damage_draw_penalty": 0.02,
+      "potential_events": {
+        "negative": 0,
+        "positive": 52
+      },
+      "potential_weight": 0.05,
+      "round_return": {
+        "max_abs": 0.02,
+        "mean": -0.0170703125,
+        "mean_abs": 0.0170703125,
+        "n": 96,
+        "negative": 96,
+        "nonzero": 96,
+        "nonzero_rate": 1.0,
+        "p95_abs": 0.02,
+        "positive": 0,
+        "std": 0.005066007845692852
+      },
+      "terminal_win_loss_bonus": 1.0
+    },
+    {
+      "contact_band_px": 240.0,
+      "damage_weight_per_10hp": 0.1,
+      "decision_reward": {
+        "max_abs": 0.05,
+        "mean": -0.004707031249999999,
+        "mean_abs": 0.005292968750000001,
+        "n": 960,
+        "negative": 96,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
+        "p95_abs": 0.05,
+        "positive": 52,
+        "std": 0.015197183594960313
+      },
+      "no_damage_draw_penalty": 0.05,
+      "potential_events": {
+        "negative": 0,
+        "positive": 52
+      },
+      "potential_weight": 0.05,
+      "round_return": {
+        "max_abs": 0.05,
+        "mean": -0.04707031250000001,
+        "mean_abs": 0.04707031250000001,
+        "n": 96,
+        "negative": 96,
+        "nonzero": 96,
+        "nonzero_rate": 1.0,
+        "p95_abs": 0.05,
+        "positive": 0,
+        "std": 0.005066007845692851
       },
       "terminal_win_loss_bonus": 1.0
     },
@@ -567,33 +532,68 @@
       "damage_weight_per_10hp": 0.1,
       "decision_reward": {
         "max_abs": 0.023958333333333335,
-        "mean": -0.0015659722222222223,
-        "mean_abs": 0.002434027777777778,
+        "mean": -0.00041406250000000004,
+        "mean_abs": 0.0015859374999999999,
         "n": 960,
         "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
+        "p95_abs": 0.01,
+        "positive": 52,
+        "std": 0.00471918233126496
+      },
+      "no_damage_draw_penalty": 0.01,
+      "potential_events": {
+        "negative": 0,
+        "positive": 52
+      },
+      "potential_weight": 0.1,
+      "round_return": {
+        "max_abs": 0.015000000000000001,
+        "mean": -0.004140625,
+        "mean_abs": 0.010442708333333333,
+        "n": 96,
+        "negative": 70,
+        "nonzero": 96,
+        "nonzero_rate": 1.0,
+        "p95_abs": 0.015000000000000001,
+        "positive": 26,
+        "std": 0.010132015691385703
+      },
+      "terminal_win_loss_bonus": 1.0
+    },
+    {
+      "contact_band_px": 240.0,
+      "damage_weight_per_10hp": 0.1,
+      "decision_reward": {
+        "max_abs": 0.023958333333333335,
+        "mean": -0.0014140625,
+        "mean_abs": 0.0025859375,
+        "n": 960,
+        "negative": 96,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
         "p95_abs": 0.02,
-        "positive": 40,
-        "std": 0.006813420200622219
+        "positive": 52,
+        "std": 0.007102292367660134
       },
       "no_damage_draw_penalty": 0.02,
       "potential_events": {
         "negative": 0,
-        "positive": 40
+        "positive": 52
       },
       "potential_weight": 0.1,
       "round_return": {
         "max_abs": 0.02,
-        "mean": -0.015659722222222224,
-        "mean_abs": 0.017118055555555556,
+        "mean": -0.014140624999999999,
+        "mean_abs": 0.016223958333333333,
         "n": 96,
-        "negative": 82,
+        "negative": 76,
         "nonzero": 96,
         "nonzero_rate": 1.0,
         "p95_abs": 0.02,
-        "positive": 14,
-        "std": 0.008948974978374913
+        "positive": 20,
+        "std": 0.010132015691385703
       },
       "terminal_win_loss_bonus": 1.0
     },
@@ -602,33 +602,33 @@
       "damage_weight_per_10hp": 0.1,
       "decision_reward": {
         "max_abs": 0.05,
-        "mean": -0.004565972222222223,
-        "mean_abs": 0.005434027777777778,
+        "mean": -0.0044140625,
+        "mean_abs": 0.005585937500000001,
         "n": 960,
         "negative": 96,
-        "nonzero": 136,
-        "nonzero_rate": 0.14166666666666666,
+        "nonzero": 148,
+        "nonzero_rate": 0.15416666666666667,
         "p95_abs": 0.05,
-        "positive": 40,
-        "std": 0.015428119182094543
+        "positive": 52,
+        "std": 0.01558711589344621
       },
       "no_damage_draw_penalty": 0.05,
       "potential_events": {
         "negative": 0,
-        "positive": 40
+        "positive": 52
       },
       "potential_weight": 0.1,
       "round_return": {
         "max_abs": 0.05,
-        "mean": -0.04565972222222223,
-        "mean_abs": 0.04565972222222223,
+        "mean": -0.044140624999999996,
+        "mean_abs": 0.044140624999999996,
         "n": 96,
         "negative": 96,
         "nonzero": 96,
         "nonzero_rate": 1.0,
         "p95_abs": 0.05,
         "positive": 0,
-        "std": 0.008948974978374913
+        "std": 0.010132015691385703
       },
       "terminal_win_loss_bonus": 1.0
     }
@@ -647,7 +647,7 @@
   "no_damage_brain_rounds": 96,
   "phi": "-max(horizontal_distance-contact_band,0)/960",
   "schema_version": 1,
-  "source_baseline_run_id": 52066455706,
-  "source_baseline_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/52066455706",
+  "source_baseline_run_id": 52117118284,
+  "source_baseline_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/52117118284",
   "status": "PASS"
 }
