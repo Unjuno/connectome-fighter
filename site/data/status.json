@@ -3,22 +3,6 @@
   "history": [
     {
       "action_rates": {
-        "A": 0.007291666666666667,
-        "B": 0.6822916666666666,
-        "BACKWARD": 0.14895833333333333,
-        "C": 0.020833333333333332,
-        "DOWN": 0.09479166666666666,
-        "FORWARD": 0.029166666666666667,
-        "UP": 0.016666666666666666
-      },
-      "independent_rounds": 48,
-      "nonzero_reward_rate": 0.0625,
-      "nonzero_reward_rounds": 3,
-      "source_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/38053064119",
-      "updated_at": "2026-10-10T12:49:42Z"
-    },
-    {
-      "action_rates": {
         "A": 0.009375,
         "B": 0.6375,
         "BACKWARD": 0.18229166666666666,
@@ -3199,40 +3183,58 @@
       "nonzero_reward_rounds": 0,
       "source_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/53105899307",
       "updated_at": "2027-01-01T07:23:58Z"
+    },
+    {
+      "action_rates": {
+        "A": 0.008333333333333333,
+        "B": 0.6208333333333333,
+        "BACKWARD": 0.18645833333333334,
+        "C": 0.04895833333333333,
+        "DOWN": 0.11145833333333334,
+        "FORWARD": 0.009375,
+        "UP": 0.014583333333333334
+      },
+      "independent_rounds": 48,
+      "nonzero_reward_rate": 0.0,
+      "nonzero_reward_rounds": 0,
+      "source_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/53192628597",
+      "updated_at": "2027-01-01T20:12:56Z"
     }
   ],
   "latest_match": {
     "replay_url": "./data/replay-latest.json",
-    "run_id": "baseline-r305-zen-nez-ZEN-NEZ",
+    "run_id": "baseline-r306-zen-nez-ZEN-NEZ",
     "winner": "DRAW"
   },
   "metrics": {
     "action_counts": {
-      "A": 6,
-      "B": 630,
-      "BACKWARD": 162,
-      "C": 32,
-      "DOWN": 104,
-      "FORWARD": 14,
-      "UP": 12
+      "A": 8,
+      "B": 596,
+      "BACKWARD": 179,
+      "C": 47,
+      "DOWN": 107,
+      "FORWARD": 9,
+      "UP": 14
     },
     "action_rates": {
-      "A": 0.00625,
-      "B": 0.65625,
-      "BACKWARD": 0.16875,
-      "C": 0.03333333333333333,
-      "DOWN": 0.10833333333333334,
-      "FORWARD": 0.014583333333333334,
-      "UP": 0.0125
+      "A": 0.008333333333333333,
+      "B": 0.6208333333333333,
+      "BACKWARD": 0.18645833333333334,
+      "C": 0.04895833333333333,
+      "DOWN": 0.11145833333333334,
+      "FORWARD": 0.009375,
+      "UP": 0.014583333333333334
     },
     "characters": {
       "GARNET": {
         "action_counts": {
-          "B": 168,
-          "BACKWARD": 16,
-          "C": 7,
-          "DOWN": 46,
-          "FORWARD": 3
+          "A": 4,
+          "B": 173,
+          "BACKWARD": 26,
+          "C": 9,
+          "DOWN": 22,
+          "FORWARD": 3,
+          "UP": 3
         },
         "decisions": 240,
         "draws": 24,
@@ -3242,13 +3244,13 @@
       },
       "LUD": {
         "action_counts": {
-          "A": 1,
-          "B": 151,
-          "BACKWARD": 47,
-          "C": 10,
-          "DOWN": 20,
-          "FORWARD": 5,
-          "UP": 6
+          "A": 2,
+          "B": 125,
+          "BACKWARD": 77,
+          "C": 14,
+          "DOWN": 14,
+          "FORWARD": 1,
+          "UP": 7
         },
         "decisions": 240,
         "draws": 24,
@@ -3258,13 +3260,13 @@
       },
       "NEZ": {
         "action_counts": {
-          "A": 2,
-          "B": 158,
-          "BACKWARD": 49,
-          "C": 4,
-          "DOWN": 20,
-          "FORWARD": 1,
-          "UP": 6
+          "A": 1,
+          "B": 139,
+          "BACKWARD": 40,
+          "C": 16,
+          "DOWN": 39,
+          "FORWARD": 4,
+          "UP": 1
         },
         "decisions": 240,
         "draws": 24,
@@ -3274,12 +3276,13 @@
       },
       "ZEN": {
         "action_counts": {
-          "A": 3,
-          "B": 153,
-          "BACKWARD": 50,
-          "C": 11,
-          "DOWN": 18,
-          "FORWARD": 5
+          "A": 1,
+          "B": 159,
+          "BACKWARD": 36,
+          "C": 8,
+          "DOWN": 32,
+          "FORWARD": 1,
+          "UP": 3
         },
         "decisions": 240,
         "draws": 24,
@@ -3307,10 +3310,10 @@
     "win": 1.0
   },
   "schema_version": 4,
-  "source_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/53105899307",
+  "source_run_url": "https://github.com/Unjuno/connectome-fighter/actions/runs/53192628597",
   "spatial_visualization": {
     "available": false,
     "policy_access": false
   },
-  "updated_at": "2027-01-01T07:23:58Z"
+  "updated_at": "2027-01-01T20:12:56Z"
 }
